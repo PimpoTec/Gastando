@@ -1,739 +1,24 @@
 <!DOCTYPE html>
-<html lang="es-AR"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
-        window.__firebase_config = firebaseConfig;
-        window.__initial_auth_token = initialAuthToken;
-        window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwNzEzOTAzMjE1MDIyMDgwMDk2NiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzMyNmQ0N2ZlNWNmOTc0ZGRfNGQyNzJmMDNfbWlzX2dhc3Rvc19wd2EuaHRtbC0xMyJ9LCJleHAiOjE3OTM4MDkwMTAsImlhdCI6MTc5MzgwNTQxMCwiYWxnIjoiUlMyNTYifQ.h9Hi676e47Z7Q88aHxS5B4Jxa4makk5BGIEgACWJHOGTgAQT1nTVcUEWV5faxexIuCip6FV6lJbvsYd0YP2y3_iZxm3o-zXwHZJ02mytsch92Bisy1xa9SSAmxFYpFDekOQQfryrWUVDRPLQAv5N36HZabHKb0tiEDs6JB9MeFJZlfecqAoxlTsujGdxtAOJaiSdrbD_qFTEt2rrS8L5_clOLIWEHMcLq0FCOeCpf_cSheclsl_IOiyUJ3COXC1M3sFvzSYXCeYdGLekd1CTbsDMA1NmjOIRPISVnayjw9s-vDitVjiivhrao4tBHgi61HWwNV3sGNhNOLLQwHbJ5Q","c_326d47fe5cf974dd_4d272f03_mis_gastos_pwa.html-13")</script><script data-bard-client-injected="true">
-  document.addEventListener('input', (event) => {
-    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
-      const clonedDoc = document.cloneNode(true);
-      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
-      injectedScripts.forEach(el => el.remove());
-      window.parent.postMessage({
-        type: 'inlineEdit',
-        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
-      }, '*');
-    }
-  });
-</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
-</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
-function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
-r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
-
- MIT License
-
- Copyright (c) 2017-2023 W.Y.
-
- Permission is hereby granted, free of charge, to any person obtaining a copy
- of this software and associated documentation files (the "Software"), to deal
- in the Software without restriction, including without limitation the rights
- to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
- copies of the Software, and to permit persons to whom the Software is
- furnished to do so, subject to the following conditions:
-
- The above copyright notice and this permission notice shall be included in
- all copies or substantial portions of the Software.
-
- THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
- IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
- FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
- AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
- LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
- OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
- SOFTWARE.
-
-*/
-function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
-function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
-function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
-function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
-var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
-function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
-function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
-function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
-function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
-return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
-function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
-function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
-c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
-function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
-function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
-function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
-function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
-function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
-function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
-d.lastIndex;b.push(e[0])}return b}
-function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
-{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
-function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
-function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
-function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
-f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
-function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
-h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
-marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
-function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
-function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
-document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
-})();</script><script data-bard-client-injected="true">(function() {
-  // Ensure this script is executed only once
-  if (window.firebaseAuthBridgeScriptLoaded) {
-    return;
-  }
-  window.firebaseAuthBridgeScriptLoaded = true;
-
-  let nextTokenPromiseId = 0;
-
-  // Stores { resolve, reject } for ongoing token requests
-  const pendingTokenPromises = {};
-
-  // Listen for messages from the Host Application
-  window.addEventListener('message', function(event) {
-
-    const messageData = event.data;
-
-  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
-      const { success, token, error, promiseId } = messageData ?? {};
-      if (pendingTokenPromises[promiseId]) {
-        if (success) {
-          pendingTokenPromises[promiseId].resolve(token);
-        } else {
-          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
-        }
-        delete pendingTokenPromises[promiseId];
-      }
-    }
-  });
-
-  // Expose a function for the Generated App to request a new Firebase token
-  window.requestNewFirebaseToken = function() {
-    const currentPromiseId = nextTokenPromiseId++;
-    const promise = new Promise((resolve, reject) => {
-      pendingTokenPromises[currentPromiseId] = { resolve, reject };
-    });
-    if (window.parent && window.parent !== window) {
-      window.parent.postMessage({
-        type: 'REQUEST_NEW_FIREBASE_TOKEN',
-        promiseId: currentPromiseId
-      }, '*');
-    } else {
-      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
-      delete pendingTokenPromises[currentPromiseId];
-    }
-    return promise;
-  };
-})();</script><script data-bard-client-injected="true">
-let realOriginalGetUserMedia = null;
-if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
-  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
-}
-
-(function() {
-  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
-    try {
-      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
-        get: function() {
-          return undefined; // Or throw an error
-        },
-        configurable: false
-      });
-    } catch (error) {
-      console.error("Error defining prototype getter:", error);
-    }
-  }
-})();
-
-(function() {
-  const pendingMediaResolvers = {};
-  let nextMediaPromiseId = 0;
-
-  function requestMediaPermissions(constraints) {
-    const mediaPromiseId = nextMediaPromiseId++;
-    const promise = new Promise((resolve, reject) => {
-      pendingMediaResolvers[mediaPromiseId] = (granted) => {
-        delete pendingMediaResolvers[mediaPromiseId];
-        resolve(granted);
-      };
-    });
-
-    window.parent.postMessage({
-      type: 'requestMediaPermission',
-      constraints: constraints,
-      promiseId: mediaPromiseId,
-    }, '*');
-
-    return promise;
-  }
-
-  let originalGetUserMedia = realOriginalGetUserMedia;
-
-  function interceptGetUserMedia() {
-    if (navigator.mediaDevices) {
-      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
-        value: function(constraints) {
-          return requestMediaPermissions(constraints).then((granted) => {
-            if (granted) {
-              if (originalGetUserMedia) {
-                return originalGetUserMedia(constraints);
-              } else {
-                throw new Error("Original getUserMedia not available.");
-              }
-            } else {
-              throw new DOMException('Permission denied', 'NotAllowedError');
-            }
-          });
-        },
-        writable: false,
-        configurable: false
-      });
-    }
-  }
-
-  interceptGetUserMedia();
-
-  const observer = new MutationObserver(function(mutationsList, observer) {
-    for (const mutation of mutationsList) {
-      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
-        interceptGetUserMedia();
-      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
-        interceptGetUserMedia();
-      } else if (mutation.type === 'childList' && mutation.addedNodes) {
-        mutation.addedNodes.forEach(node => {
-          if (node === navigator.mediaDevices) {
-            interceptGetUserMedia();
-          }
-        });
-      }
-    }
-  });
-
-  function interceptSpeechRecognition() {
-    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
-      return;
-    }
-
-    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-
-    const SpeechRecognitionWrapper = function(...args) {
-      const recognizer = new OriginalSpeechRecognition(...args);
-      const originalStart = recognizer.start.bind(recognizer);
-
-      recognizer.start = function() {
-        requestMediaPermissions({ audio: true }).then(granted => {
-          if (granted) {
-            originalStart();
-          } else {
-            const errorEvent = new SpeechRecognitionErrorEvent('error');
-            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
-            recognizer.dispatchEvent(errorEvent);
-          }
-        });
-      };
-
-      return recognizer;
-    };
-
-    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
-    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
-
-    if (window.SpeechRecognition) {
-      window.SpeechRecognition = SpeechRecognitionWrapper;
-    }
-    if (window.webkitSpeechRecognition) {
-      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
-    }
-  }
-
-  interceptSpeechRecognition();
-
-  window.addEventListener('message', function(event) {
-    if (event.data) {
-      if (event.data.type === 'resolveMediaPermission') {
-        const { promiseId, granted } = event.data;
-        if (pendingMediaResolvers[promiseId]) {
-          pendingMediaResolvers[promiseId](granted);
-        }
-      }
-    }
-  });
-
-})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
-function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
-
- Copyright The Closure Library Authors.
- SPDX-License-Identifier: Apache-2.0
-*/
-function A(b,d){function e(){}e.prototype=d.prototype;b.j=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
-let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
-null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.i="";var l=0,t=null,r=null,q=[],F=new TextEncoder,G=new TextDecoder;
-c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*16|0;return(f===
-"x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;(g=t)==null||g.postMessage(a)}};
-Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
-(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
-url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
-</script><script data-bard-client-injected="true">((function(modelInformation) {
-  const originalFetch = window.fetch;
-  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
-  let googleLlmBaseApiUrls = [
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
-    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
-  ];
-  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
-    googleLlmBaseApiUrls.push(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
-    );
-  });
-  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
-    googleLlmBaseApiUrls.push(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
-    );
-  });
-  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
-    googleLlmBaseApiUrls.push(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
-    );
-  });
-  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
-    googleLlmBaseApiUrls.push(
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
-      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
-    );
-  });
-
-  const pendingFetchResolvers = {};
-  let nextPromiseId = 0;
-
-  function handleStringInput(input, optionsArgument) {
-    const actualUrl = input;
-    const fetchCallArgs = [actualUrl, optionsArgument];
-    const effectiveOptions = optionsArgument || {};
-    const bodyForApiKeyCheck = effectiveOptions.body;
-    const bodyForPostMessage = effectiveOptions.body;
-    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
-  }
-
-  function handleRequestInput(input, optionsArgument) {
-    const actualUrl = input.url;
-    const fetchCallArgs = [input, optionsArgument];
-    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
-    let bodyForApiKeyCheck;
-    let bodyForPostMessage;
-
-    if (optionsArgument) {
-      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
-      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
-      if ('body' in optionsArgument) {
-        bodyForApiKeyCheck = optionsArgument.body;
-        bodyForPostMessage = optionsArgument.body;
-      } else {
-        bodyForApiKeyCheck = undefined;
-        bodyForPostMessage = input.body;
-      }
-    } else {
-      bodyForApiKeyCheck = undefined;
-      bodyForPostMessage = input.body;
-    }
-    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
-  }
-
-  window.fetch = function(input, optionsArgument) {
-    let actualUrl;
-    let fetchCallArgs;
-    let effectiveOptions = {};
-    let bodyForApiKeyCheck;
-    let bodyForPostMessage;
-
-    if (typeof input === 'string') {
-      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
-    } else if (input instanceof Request) {
-      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
-    } else {
-      return originalFetch.apply(window, [input, optionsArgument]);
-    }
-
-    effectiveOptions.method = effectiveOptions.method || 'GET';
-    if (!effectiveOptions.headers) {
-      effectiveOptions.headers = new Headers();
-    }
-
-
-    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
-      let apiKeyIsNull = true;
-
-      const regex = new RegExp("models/([^:]+)");
-      const modelNameMatch = actualUrl.match(regex);
-      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
-
-
-      try {
-        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
-        const apiKeyParam = urlObject.searchParams.get('key');
-        if (apiKeyParam) {
-          apiKeyIsNull = false;
-        }
-      } catch (e) {
-        // Continue checks even if URL parsing fails
-      }
-
-      if (apiKeyIsNull && effectiveOptions.headers) {
-        const h = new Headers(effectiveOptions.headers);
-        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
-        if (apiKeyHeaderValue) {
-          apiKeyIsNull = false;
-          return originalFetch.apply(window, fetchCallArgs);
-        }
-      }
-
-      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
-        try {
-          const bodyData = JSON.parse(bodyForApiKeyCheck);
-          if (bodyData && bodyData.apiKey) {
-            apiKeyIsNull = false;
-            return originalFetch.apply(window, fetchCallArgs);
-          }
-        } catch (e) {
-          // Ignore JSON parsing errors
-        }
-      }
-
-      if(apiKeyIsNull) {
-        const promiseId = nextPromiseId++;
-        const promise = new Promise((resolve) => {
-          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
-            delete pendingFetchResolvers[promiseId];
-            resolve(resolvedResponse);
-          };
-        });
-
-        let serializedBodyForPostMessage;
-        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
-            serializedBodyForPostMessage = bodyForPostMessage;
-        } else if (bodyForPostMessage instanceof ReadableStream) {
-            serializedBodyForPostMessage = null;
-        } else {
-            try {
-                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
-            } catch (e) {
-                serializedBodyForPostMessage = null;
-            }
-        }
-
-        const messageOptions = {
-            method: effectiveOptions.method,
-            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
-            body: serializedBodyForPostMessage
-        };
-
-        window.parent.postMessage({
-          type: 'requestFetch',
-          url: actualUrl,
-          modelName: modelName,
-          options: messageOptions,
-          promiseId: promiseId,
-        }, '*');
-
-        return promise;
-      }
-      return originalFetch.apply(window, fetchCallArgs);
-    }
-    return originalFetch.apply(window, fetchCallArgs);
-  };
-
-  window.addEventListener('message', function(event) {
-    if (event.data && event.data.type === 'resolveFetch') {
-      const { promiseId, response } = event.data;
-      if (pendingFetchResolvers[promiseId]) {
-        try {
-          const reconstructedResponse = new Response(response.body, {
-            status: response.status,
-            statusText: response.statusText,
-            headers: new Headers(response.headers),
-          });
-          pendingFetchResolvers[promiseId](reconstructedResponse);
-        } catch (error) {
-          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
-        }
-      }
-    }
-  });
-
-}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
-  function normalizeSlug(str) {
-    try {
-      return str
-        .trim()
-        .toLowerCase()
-        .replace(/[^p{L}p{N}s_-]/gu, '')
-        .replace(/s+/g, '-');
-    } catch (e) {
-      return str
-        .trim()
-        .toLowerCase()
-        .replace(/[^a-z0-9s_-]/g, '')
-        .replace(/s+/g, '-');
-    }
-  }
-
-  function findTargetElement(hash) {
-    if (!hash || hash === '#') {
-      return null;
-    }
-    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
-    let decodedId = rawId;
-    try {
-      decodedId = decodeURIComponent(rawId);
-    } catch (e) {
-      // Ignore URI malformed errors.
-    }
-
-    // 1. Direct ID match (raw and decoded).
-    let target = document.getElementById(rawId) || document.getElementById(decodedId);
-    if (target) {
-      return target;
-    }
-
-    // 2. Name attribute match (<a name="...">).
-    try {
-      if (typeof CSS !== 'undefined' && CSS.escape) {
-        target =
-          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
-          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
-      } else {
-        const namedElements = document.getElementsByName(rawId);
-        if (namedElements && namedElements.length > 0) {
-          return namedElements[0];
-        }
-      }
-    } catch (e) {
-      // Ignore querySelector syntax errors.
-    }
-    if (target) {
-      return target;
-    }
-
-    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
-    const targetSlug = normalizeSlug(decodedId);
-    if (targetSlug) {
-      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
-        if (normalizeSlug(heading.textContent || '') === targetSlug) {
-          return heading;
-        }
-      }
-    }
-
-    return null;
-  }
-
-  document.addEventListener('click', function(event) {
-    const target = event.target;
-    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
-    if (!anchor) {
-      return;
-    }
-
-    const href = anchor.getAttribute('href');
-    if (
-      !href ||
-      href.trim().toLowerCase().startsWith('javascript:') ||
-      anchor.hasAttribute('download')
-    ) {
-      return;
-    }
-
-    // Check if the link is an in-page hash / anchor link.
-    if (href.startsWith('#')) {
-      event.preventDefault();
-      const targetElement = findTargetElement(href);
-      if (targetElement) {
-        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
-      }
-      return;
-    }
-
-    // Check if the URL has the same origin/pathname but with a hash.
-    try {
-      const url = new URL(anchor.href, window.location.href);
-      if (
-        url.hash &&
-        url.origin === window.location.origin &&
-        url.pathname === window.location.pathname
-      ) {
-        event.preventDefault();
-        const targetElement = findTargetElement(url.hash);
-        if (targetElement) {
-          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
-        }
-        return;
-      }
-    } catch (e) {
-      // Fall through if URL parsing fails.
-    }
-
-    // For all external or full navigation links, prevent iframe-level navigation
-    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
-    // safely in a new tab/window.
-    if (anchor.target !== '_blank') {
-      event.preventDefault();
-      window.open(anchor.href, '_blank', 'noopener,noreferrer');
-    }
-  }, {capture: true});
-})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
-</script><script data-bard-client-injected="true">(function() {
-  const originalConsoleLog = console.log;
-  const originalConsoleError = console.error;
-
-    /**
-   * Normalizes an error event or a promise rejection reason into a structured error object.
-   * @param {*} errorEventOrReason The error object or reason.
-   * @return {object} Structured error data { message, name, stack }.
-   */
-  function getErrorObject(errorEventOrReason) {
-    if (errorEventOrReason instanceof Error) {
-      return {
-        message: errorEventOrReason.message,
-        name: errorEventOrReason.name,
-        stack: errorEventOrReason.stack,
-      };
-    }
-    // Fallback for non-Error objects.
-    try {
-      return {
-        message: JSON.stringify(errorEventOrReason),
-        name: 'UnknownErrorType',
-        stack: null,
-      };
-    } catch (e) {
-      return {
-        message: String(errorEventOrReason),
-        name: 'UnknownErrorTypeNonStringifiable',
-        stack: null,
-      };
-    }
-  }
-
-  /**
-   * Converts an array of arguments (from log/error) into a single string.
-   * Handles Error objects specially to include their message and stack.
-   * @param {Array<*>} args - Arguments passed to console methods.
-   * @return {string} A string representation of the arguments.
-   */
-  function stringifyArgs(args) {
-    return args
-      .map((arg) => {
-        if (arg instanceof Error) {
-          const {message, stack} = arg;
-          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
-        }
-        if (typeof arg === 'object' && arg !== null) {
-          try {
-            return JSON.stringify(arg);
-          } catch (error) {
-            return '[Circular Object]';
-          }
-        } else {
-          return String(arg);
-        }
-      })
-      .join(' ');
-  }
-
-  console.log = function(...args) {
-    const logString = stringifyArgs(args);
-    window.parent.postMessage({ type: 'log', message: logString }, '*');
-    originalConsoleLog.apply(console, args);
-  };
-
-  console.error = function(...args) {
-    let errorData;
-    if (args.length > 0 && args[0] instanceof Error) {
-      const err = args[0];
-      // If the first arg is an Error, capture its details.
-      errorData = {
-        type: 'error',
-        source: 'CONSOLE_ERROR',
-        ...getErrorObject(err),
-        rawArgsString: stringifyArgs(args.slice(1)),
-        timestamp: new Date().toISOString(),
-      };
-    } else {
-      // If not an Error object, treat all args as a general error message.
-      errorData = {
-        type: 'error',
-        source: 'CONSOLE_ERROR',
-        message: stringifyArgs(args),
-        name: 'ConsoleLoggedError',
-        stack: null,
-        timestamp: new Date().toISOString(),
-      };
-    }
-    window.parent.postMessage(errorData, '*');
-    originalConsoleError.apply(console, args);
-  };
-
-  // Listen for global unhandled synchronous errors.
-  window.addEventListener('error', function(event) {
-    const errorDetails = event.error ? getErrorObject(event.error) : {
-      message: event.message,
-      name: 'GlobalError',
-      stack: null,
-      filename: event.filename,
-      lineno: event.lineno,
-      colno: event.colno,
-    };
-
-    window.parent.postMessage({
-      type: 'error',
-      source: 'global',
-      ...errorDetails,
-      message: errorDetails.message || event.message,
-      timestamp: new Date().toISOString(),
-    }, '*');
-  });
-
-  // Listen for unhandled promise rejections (asynchronous errors).
-  window.addEventListener('unhandledrejection', function(event) {
-    const errorDetails = getErrorObject(event.reason);
-
-    window.parent.postMessage({
-      type: 'error',
-      source: 'unhandledrejection',
-      ...errorDetails,
-      message: errorDetails.message || 'Unhandled Promise Rejection',
-      timestamp: new Date().toISOString(),
-    }, '*');
-  });
-
-})();</script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <meta name="theme-color" content="#141619" id="meta-theme-color">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="MangoAR">
-  <meta name="mobile-web-app-capable" content="yes">
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#141619" id="meta-theme-color" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="MangoAR" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <title>MangoAR — Mis Gastos Mensuales</title>
-  <link rel="manifest" href="manifest.json" id="pwa-manifest-link">
-  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-  <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png">
+  <link rel="manifest" href="manifest.json" id="pwa-manifest-link" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 
   <script>
     tailwind.config = {
@@ -812,7 +97,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
     }
   </style>
-<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, system-ui, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:Inter, system-ui, sans-serif;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border-width:0}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.-right-1{right:-0.25rem}.-top-1{top:-0.25rem}.top-0{top:0px}.bottom-0{bottom:0px}.bottom-20{bottom:5rem}.left-0{left:0px}.left-3{left:0.75rem}.right-0{right:0px}.right-2\.5{right:0.625rem}.right-5{right:1.25rem}.top-2\.5{top:0.625rem}.top-3{top:0.75rem}.left-1\/2{left:50%}.top-16{top:4rem}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.col-span-2{grid-column:span 2 / span 2}.mx-3\.5{margin-left:0.875rem;margin-right:0.875rem}.mx-4{margin-left:1rem;margin-right:1rem}.mx-auto{margin-left:auto;margin-right:auto}.mt-3{margin-top:0.75rem}.mt-3\.5{margin-top:0.875rem}.-ml-2{margin-left:-0.5rem}.mb-1{margin-bottom:0.25rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-2\.5{margin-top:0.625rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-2\.5{height:0.625rem}.h-4{height:1rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-9{height:2.25rem}.h-\[52px\]{height:52px}.max-h-\[92vh\]{max-height:92vh}.max-h-\[94vh\]{max-height:94vh}.max-h-\[60vh\]{max-height:60vh}.min-h-screen{min-height:100vh}.w-full{width:100%}.w-2\.5{width:0.625rem}.w-4{width:1rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-11{width:2.75rem}.w-20{width:5rem}.w-24{width:6rem}.w-28{width:7rem}.w-36{width:9rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-9{width:2.25rem}.w-\[52px\]{width:52px}.min-w-0{min-width:0px}.max-w-\[140px\]{max-width:140px}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-2{--tw-translate-y:-0.5rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-\[\#eceef2\] > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(236 238 242 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-\[20px\]{border-radius:20px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.rounded-\[22px\]{border-radius:22px}.rounded-b-\[24px\]{border-bottom-right-radius:24px;border-bottom-left-radius:24px}.rounded-t-\[28px\]{border-top-left-radius:28px;border-top-right-radius:28px}.border{border-width:1px}.border-x{border-left-width:1px;border-right-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-\[\#e6e8ec\]{--tw-border-opacity:1;border-color:rgb(230 232 236 / var(--tw-border-opacity, 1))}.border-\[\#ee8434\]\/30{border-color:rgb(238 132 52 / 0.3)}.border-\[\#f5d0b2\]{--tw-border-opacity:1;border-color:rgb(245 208 178 / var(--tw-border-opacity, 1))}.border-black\/5{border-color:rgb(0 0 0 / 0.05)}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-\[\#cde3d5\]{--tw-border-opacity:1;border-color:rgb(205 227 213 / var(--tw-border-opacity, 1))}.border-\[\#eceef2\]{--tw-border-opacity:1;border-color:rgb(236 238 242 / var(--tw-border-opacity, 1))}.border-\[\#ee8434\]\/35{border-color:rgb(238 132 52 / 0.35)}.border-amber-500\/30{border-color:rgb(245 158 11 / 0.3)}.border-black\/10{border-color:rgb(0 0 0 / 0.1)}.bg-\[\#e9ebee\]{--tw-bg-opacity:1;background-color:rgb(233 235 238 / var(--tw-bg-opacity, 1))}.bg-\[\#141619\]{--tw-bg-opacity:1;background-color:rgb(20 22 25 / var(--tw-bg-opacity, 1))}.bg-\[\#22252b\]{--tw-bg-opacity:1;background-color:rgb(34 37 43 / var(--tw-bg-opacity, 1))}.bg-\[\#ee8434\]{--tw-bg-opacity:1;background-color:rgb(238 132 52 / var(--tw-bg-opacity, 1))}.bg-\[\#ee8434\]\/15{background-color:rgb(238 132 52 / 0.15)}.bg-\[\#f4f5f7\]{--tw-bg-opacity:1;background-color:rgb(244 245 247 / var(--tw-bg-opacity, 1))}.bg-\[\#fff6ed\]{--tw-bg-opacity:1;background-color:rgb(255 246 237 / var(--tw-bg-opacity, 1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-\[\#1f7a4c\]{--tw-bg-opacity:1;background-color:rgb(31 122 76 / var(--tw-bg-opacity, 1))}.bg-\[\#e6e8ec\]{--tw-bg-opacity:1;background-color:rgb(230 232 236 / var(--tw-bg-opacity, 1))}.bg-\[\#e8eaee\]{--tw-bg-opacity:1;background-color:rgb(232 234 238 / var(--tw-bg-opacity, 1))}.bg-\[\#e8f3ec\]{--tw-bg-opacity:1;background-color:rgb(232 243 236 / var(--tw-bg-opacity, 1))}.bg-\[\#e9ecef\]{--tw-bg-opacity:1;background-color:rgb(233 236 239 / var(--tw-bg-opacity, 1))}.bg-\[\#eb001b\]{--tw-bg-opacity:1;background-color:rgb(235 0 27 / var(--tw-bg-opacity, 1))}.bg-\[\#f1f3f5\]{--tw-bg-opacity:1;background-color:rgb(241 243 245 / var(--tw-bg-opacity, 1))}.bg-\[\#f79e1b\]{--tw-bg-opacity:1;background-color:rgb(247 158 27 / var(--tw-bg-opacity, 1))}.bg-\[\#f7f8fa\]{--tw-bg-opacity:1;background-color:rgb(247 248 250 / var(--tw-bg-opacity, 1))}.bg-\[\#f8f9fa\]{--tw-bg-opacity:1;background-color:rgb(248 249 250 / var(--tw-bg-opacity, 1))}.bg-\[\#fff3e8\]{--tw-bg-opacity:1;background-color:rgb(255 243 232 / var(--tw-bg-opacity, 1))}.bg-amber-500\/10{background-color:rgb(245 158 11 / 0.1)}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-black\/5{background-color:rgb(0 0 0 / 0.05)}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-black\/\[0\.045\]{background-color:rgb(0 0 0 / 0.045)}.bg-rose-500\/10{background-color:rgb(244 63 94 / 0.1)}.bg-transparent{background-color:transparent}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-zinc-100{--tw-bg-opacity:1;background-color:rgb(244 244 245 / var(--tw-bg-opacity, 1))}.stroke-\[2\.5\]{stroke-width:2.5}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-0\.5{padding:0.125rem}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3\.5{padding:0.875rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.px-0\.5{padding-left:0.125rem;padding-right:0.125rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.pb-3\.5{padding-bottom:0.875rem}.pb-32{padding-bottom:8rem}.pt-3\.5{padding-top:0.875rem}.pb-0\.5{padding-bottom:0.125rem}.pb-2{padding-bottom:0.5rem}.pb-3{padding-bottom:0.75rem}.pl-9{padding-left:2.25rem}.pr-8{padding-right:2rem}.pt-0\.5{padding-top:0.125rem}.pt-1{padding-top:0.25rem}.pt-1\.5{padding-top:0.375rem}.pt-2{padding-top:0.5rem}.pt-2\.5{padding-top:0.625rem}.pr-0\.5{padding-right:0.125rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:Inter, system-ui, sans-serif}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.font-black{font-weight:900}.font-extrabold{font-weight:800}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-tighter{letter-spacing:-0.05em}.tracking-wider{letter-spacing:0.05em}.text-\[\#181a1f\]{--tw-text-opacity:1;color:rgb(24 26 31 / var(--tw-text-opacity, 1))}.text-\[\#9a4a10\]{--tw-text-opacity:1;color:rgb(154 74 16 / var(--tw-text-opacity, 1))}.text-\[\#ee8434\]{--tw-text-opacity:1;color:rgb(238 132 52 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-zinc-200{--tw-text-opacity:1;color:rgb(228 228 231 / var(--tw-text-opacity, 1))}.text-zinc-300{--tw-text-opacity:1;color:rgb(212 212 216 / var(--tw-text-opacity, 1))}.text-zinc-400{--tw-text-opacity:1;color:rgb(161 161 170 / var(--tw-text-opacity, 1))}.text-zinc-500{--tw-text-opacity:1;color:rgb(113 113 122 / var(--tw-text-opacity, 1))}.text-\[\#141619\]{--tw-text-opacity:1;color:rgb(20 22 25 / var(--tw-text-opacity, 1))}.text-\[\#1a1f71\]{--tw-text-opacity:1;color:rgb(26 31 113 / var(--tw-text-opacity, 1))}.text-\[\#1f3a2c\]{--tw-text-opacity:1;color:rgb(31 58 44 / var(--tw-text-opacity, 1))}.text-\[\#1f7a4c\]{--tw-text-opacity:1;color:rgb(31 122 76 / var(--tw-text-opacity, 1))}.text-\[\#2f523f\]{--tw-text-opacity:1;color:rgb(47 82 63 / var(--tw-text-opacity, 1))}.text-\[\#3b5747\]{--tw-text-opacity:1;color:rgb(59 87 71 / var(--tw-text-opacity, 1))}.text-\[\#4b5563\]{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-\[\#c84b31\]{--tw-text-opacity:1;color:rgb(200 75 49 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-zinc-600{--tw-text-opacity:1;color:rgb(82 82 91 / var(--tw-text-opacity, 1))}.text-rose-500{--tw-text-opacity:1;color:rgb(244 63 94 / var(--tw-text-opacity, 1))}.placeholder-zinc-400::placeholder{--tw-placeholder-opacity:1;color:rgb(161 161 170 / var(--tw-placeholder-opacity, 1))}.accent-\[\#1f7a4c\]{accent-color:#1f7a4c}.accent-\[\#ee8434\]{accent-color:#ee8434}.opacity-90{opacity:0.9}.opacity-0{opacity:0}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_0_8px_rgba\(52\2c 211\2c 153\2c 0\.75\)\]{--tw-shadow:0 0 8px rgba(52,211,153,0.75);--tw-shadow-colored:0 0 8px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[\#ee8434\]\/30{--tw-shadow-color:rgb(238 132 52 / 0.3);--tw-shadow:var(--tw-shadow-colored)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.selection\:bg-\[\#ee8434\] *::selection{--tw-bg-opacity:1;background-color:rgb(238 132 52 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-\[\#ee8434\]::selection{--tw-bg-opacity:1;background-color:rgb(238 132 52 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-\[\#db6c1e\]:hover{--tw-bg-opacity:1;background-color:rgb(219 108 30 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/10:hover{background-color:rgb(255 255 255 / 0.1)}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-black\/10:hover{background-color:rgb(0 0 0 / 0.1)}.hover\:bg-black\/5:hover{background-color:rgb(0 0 0 / 0.05)}.hover\:bg-rose-500\/20:hover{background-color:rgb(244 63 94 / 0.2)}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:text-zinc-600:hover{--tw-text-opacity:1;color:rgb(82 82 91 / var(--tw-text-opacity, 1))}.hover\:text-zinc-700:hover{--tw-text-opacity:1;color:rgb(63 63 70 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:opacity-85:hover{opacity:0.85}.hover\:opacity-90:hover{opacity:0.9}.focus\:border-\[\#ee8434\]:focus{--tw-border-opacity:1;border-color:rgb(238 132 52 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.dark\:block:is(.dark *){display:block}.dark\:hidden:is(.dark *){display:none}.dark\:divide-\[\#2a2e37\]:is(.dark *) > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(42 46 55 / var(--tw-divide-opacity, 1))}.dark\:border-\[\#2a2e37\]:is(.dark *){--tw-border-opacity:1;border-color:rgb(42 46 55 / var(--tw-border-opacity, 1))}.dark\:border-\[\#4a3525\]:is(.dark *){--tw-border-opacity:1;border-color:rgb(74 53 37 / var(--tw-border-opacity, 1))}.dark\:border-white\/5:is(.dark *){border-color:rgb(255 255 255 / 0.05)}.dark\:border-\[\#263c31\]:is(.dark *){--tw-border-opacity:1;border-color:rgb(38 60 49 / var(--tw-border-opacity, 1))}.dark\:border-white\/10:is(.dark *){border-color:rgb(255 255 255 / 0.1)}.dark\:bg-\[\#0d0f12\]:is(.dark *){--tw-bg-opacity:1;background-color:rgb(13 15 18 / var(--tw-bg-opacity, 1))}.dark\:bg-\[\#141619\]:is(.dark *){--tw-bg-opacity:1;background-color:rgb(20 22 25 / var(--tw-bg-opacity, 1))}.dark\:bg-\[\#252830\]:is(.dark *){--tw-bg-opacity:1;background-color:rgb(37 40 48 / var(--tw-bg-opacity, 1))}.dark\:bg-\[\#292018\]:is(.dark *){--tw-bg-opacity:1;background-color:rgb(41 32 24 / var(--tw-bg-opacity, 1))}.dark\:bg-\[\#181b20\]:is(.dark *){--tw-bg-opacity:1;background-color:rgb(24 27 32 / var(--tw-bg-opacity, 1))}.dark\:bg-\[\#181b20\]\/95:is(.dark *){background-color:rgb(24 27 32 / 0.95)}.dark\:bg-\[\#192620\]:is(.dark *){--tw-bg-opacity:1;background-color:rgb(25 38 32 / var(--tw-bg-opacity, 1))}.dark\:bg-\[\#22252b\]:is(.dark *){--tw-bg-opacity:1;background-color:rgb(34 37 43 / var(--tw-bg-opacity, 1))}.dark\:bg-\[\#2c221b\]:is(.dark *){--tw-bg-opacity:1;background-color:rgb(44 34 27 / var(--tw-bg-opacity, 1))}.dark\:bg-white\/10:is(.dark *){background-color:rgb(255 255 255 / 0.1)}.dark\:bg-white\/\[0\.05\]:is(.dark *){background-color:rgb(255 255 255 / 0.05)}.dark\:bg-zinc-800:is(.dark *){--tw-bg-opacity:1;background-color:rgb(39 39 42 / var(--tw-bg-opacity, 1))}.dark\:text-\[\#f3f4f6\]:is(.dark *){--tw-text-opacity:1;color:rgb(243 244 246 / var(--tw-text-opacity, 1))}.dark\:text-\[\#f59b56\]:is(.dark *){--tw-text-opacity:1;color:rgb(245 155 86 / var(--tw-text-opacity, 1))}.dark\:text-white:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.dark\:text-\[\#4ade80\]:is(.dark *){--tw-text-opacity:1;color:rgb(74 222 128 / var(--tw-text-opacity, 1))}.dark\:text-\[\#86efac\]:is(.dark *){--tw-text-opacity:1;color:rgb(134 239 172 / var(--tw-text-opacity, 1))}.dark\:text-\[\#f87171\]:is(.dark *){--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.dark\:text-amber-300:is(.dark *){--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.dark\:text-amber-400:is(.dark *){--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.dark\:text-blue-400:is(.dark *){--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.dark\:text-rose-400:is(.dark *){--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.dark\:text-zinc-200:is(.dark *){--tw-text-opacity:1;color:rgb(228 228 231 / var(--tw-text-opacity, 1))}.dark\:text-zinc-300:is(.dark *){--tw-text-opacity:1;color:rgb(212 212 216 / var(--tw-text-opacity, 1))}.dark\:text-zinc-400:is(.dark *){--tw-text-opacity:1;color:rgb(161 161 170 / var(--tw-text-opacity, 1))}.dark\:hover\:bg-white\/15:hover:is(.dark *){background-color:rgb(255 255 255 / 0.15)}.dark\:hover\:bg-white\/5:hover:is(.dark *){background-color:rgb(255 255 255 / 0.05)}.dark\:hover\:text-zinc-200:hover:is(.dark *){--tw-text-opacity:1;color:rgb(228 228 231 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:right-\[calc\(50\%-12\.5rem\)\]{right:calc(50% - 12.5rem)}.sm\:col-span-3{grid-column:span 3 / span 3}.sm\:col-span-4{grid-column:span 4 / span 4}.sm\:col-span-5{grid-column:span 5 / span 5}.sm\:mx-4{margin-left:1rem;margin-right:1rem}.sm\:max-w-\[180px\]{max-width:180px}.sm\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:items-center{align-items:center}.sm\:rounded-\[28px\]{border-radius:28px}.sm\:border{border-width:1px}.sm\:p-5{padding:1.25rem}.sm\:px-4{padding-left:1rem;padding-right:1rem}.sm\:text-\[34px\]{font-size:34px}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}</style></head>
+</head>
 <body class="bg-[#e9ebee] text-[#181a1f] dark:bg-[#0d0f12] dark:text-[#f3f4f6] min-h-screen w-full transition-colors duration-200 selection:bg-[#ee8434] selection:text-white">
 
   <!-- Contenedor mobile-first con scroll vertical nativo fluido y encuadre 100% ajustado -->
@@ -837,13 +122,15 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
         <!-- Controles a la derecha: puntito de estado (rojo/amarillo/verde) + botón de tema -->
         <div class="flex items-center gap-1.5 shrink-0">
-          <button type="button" id="btn-offline-toggle" onclick="toggleOfflineSimulation()" title="Guardado (Verde: guardado · Amarillo: sincronizando · Rojo: offline)" class="relative w-8 h-8 rounded-full bg-[#22252b] border border-white/10 flex items-center justify-center hover:bg-white/10 transition shrink-0">
+          <button type="button" id="btn-offline-toggle" onclick="toggleOfflineSimulation()" title="Guardado (Verde: guardado · Amarillo: sincronizando · Rojo: offline)"
+            class="relative w-8 h-8 rounded-full bg-[#22252b] border border-white/10 flex items-center justify-center hover:bg-white/10 transition shrink-0">
             <span id="status-dot" class="w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.75)] transition-colors duration-200"></span>
             <span id="status-label" class="sr-only">Guardado</span>
             <span id="sync-queue-badge" class="hidden absolute -top-1 -right-1 px-1 rounded-full text-[9px] bg-rose-500 text-white font-bold leading-tight">0</span>
           </button>
 
-          <button type="button" id="btn-theme-toggle" onclick="toggleTheme()" title="Cambiar entre tema claro y oscuro" class="w-8 h-8 rounded-full bg-[#22252b] border border-white/10 flex items-center justify-center text-zinc-300 hover:text-white transition shrink-0">
+          <button type="button" id="btn-theme-toggle" onclick="toggleTheme()" title="Cambiar entre tema claro y oscuro"
+            class="w-8 h-8 rounded-full bg-[#22252b] border border-white/10 flex items-center justify-center text-zinc-300 hover:text-white transition shrink-0">
             <svg class="w-4 h-4 hidden dark:block text-[#ee8434]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <circle cx="12" cy="12" r="5"></circle>
               <line x1="12" y1="1" x2="12" y2="3"></line>
@@ -864,7 +151,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
       <!-- Selector de Mes tipo píldora minimalista (< Abril 2025 >) -->
       <div class="mt-3 flex items-center justify-between px-1">
-        <button type="button" onclick="changeMonth(-1)" class="w-8 h-8 rounded-full flex items-center justify-center text-zinc-400 hover:text-white hover:bg-white/10 active:scale-95 transition">
+        <button type="button" onclick="changeMonth(-1)"
+          class="w-8 h-8 rounded-full flex items-center justify-center text-zinc-400 hover:text-white hover:bg-white/10 active:scale-95 transition">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>
         </button>
 
@@ -877,7 +165,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           </button>
         </div>
 
-        <button type="button" onclick="changeMonth(1)" class="w-8 h-8 rounded-full flex items-center justify-center text-zinc-400 hover:text-white hover:bg-white/10 active:scale-95 transition">
+        <button type="button" onclick="changeMonth(1)"
+          class="w-8 h-8 rounded-full flex items-center justify-center text-zinc-400 hover:text-white hover:bg-white/10 active:scale-95 transition">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"></polyline></svg>
         </button>
       </div>
@@ -911,7 +200,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </div>
       </div>
       <form onsubmit="submitQuickWelcomeEmail(event)" class="flex items-center gap-2">
-        <input id="welcome-email-input" type="email" required="" placeholder="Escribí tu email..." value="" class="flex-1 px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] border border-[#e6e8ec] dark:border-[#2a2e37] text-xs font-semibold text-[#181a1f] dark:text-white focus:outline-none focus:border-[#ee8434]">
+        <input id="welcome-email-input" type="email" required placeholder="Escribí tu email..." value=""
+          class="flex-1 px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] border border-[#e6e8ec] dark:border-[#2a2e37] text-xs font-semibold text-[#181a1f] dark:text-white focus:outline-none focus:border-[#ee8434]" />
         <button type="submit" class="px-3.5 py-2 rounded-xl bg-[#ee8434] hover:bg-[#db6c1e] text-white font-bold text-xs shrink-0 transition">
           Ingresar
         </button>
@@ -974,6 +264,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <div class="text-[9px] text-zinc-500 dark:text-zinc-400">Cobrando y pagando todo</div>
               </div>
             </div>
+            <div id="hero-destinada-strip" class="hidden pt-2 border-t border-black/10 dark:border-white/10 flex items-center justify-between gap-2 text-[11px]">
+              <div class="min-w-0">
+                <span class="font-bold text-indigo-700 dark:text-indigo-300">🎯 Plata destinada (sin confirmar):</span>
+                <strong id="hero-destinada-valor" class="mono-num font-bold text-indigo-800 dark:text-indigo-200 ml-1">- $ 0</strong>
+              </div>
+              <div class="text-right shrink-0">
+                <span class="text-[10px] text-zinc-500 dark:text-zinc-400 block leading-none">Libre desp. de destinos</span>
+                <strong id="hero-libre-post-destinos" class="mono-num text-sm font-extrabold text-[#1f7a4c] dark:text-[#4ade80]">$ 0</strong>
+              </div>
+            </div>
           </div>
 
           <div class="mt-3 pt-2.5 border-t border-black/10 dark:border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs">
@@ -1005,7 +305,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
           <!-- Buscador fino y limpio -->
           <div class="relative">
-            <input id="tx-search-input" type="search" placeholder="Buscar por palabra (ej. Supermercado, Inglés, Vuelo)..." oninput="onSearchQueryChanged(this.value)" class="w-full pl-9 pr-8 py-2.5 rounded-2xl classic-card text-xs font-medium text-[#181a1f] dark:text-white placeholder-zinc-400 focus:outline-none focus:border-[#ee8434]">
+            <input id="tx-search-input" type="search" placeholder="Buscar por palabra (ej. Supermercado, Inglés, Vuelo)..."
+              oninput="onSearchQueryChanged(this.value)"
+              class="w-full pl-9 pr-8 py-2.5 rounded-2xl classic-card text-xs font-medium text-[#181a1f] dark:text-white placeholder-zinc-400 focus:outline-none focus:border-[#ee8434]" />
             <svg class="w-4 h-4 text-zinc-400 absolute left-3 top-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
@@ -1027,6 +329,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <!-- Primeros 2 gastos fijos anclados todos los meses (derivación directa al desglose) -->
           <div id="pinned-monthly-rows" class="space-y-2"></div>
 
+          <!-- Bloque dedicado: Destinar plata / Planear gastos sin confirmar -->
+          <div id="planned-allocations-card" class="space-y-2"></div>
+
           <!-- Tarjeta contenedora de últimos movimientos -->
           <div id="resumen-tx-list" class="classic-card rounded-[20px] divide-y divide-[#eceef2] dark:divide-[#2a2e37] overflow-hidden"></div>
         </div>
@@ -1046,7 +351,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               Incluye +1,25% de impuestos al pagar el resumen el mes siguiente
             </p>
           </div>
-          <button type="button" onclick="openCardClosingsModal(false)" class="px-3 py-2 rounded-xl bg-[#fff3e8] dark:bg-[#2c221b] text-[#ee8434] text-xs font-bold hover:opacity-90 transition shrink-0">
+          <button type="button" onclick="openCardClosingsModal(false)"
+            class="px-3 py-2 rounded-xl bg-[#fff3e8] dark:bg-[#2c221b] text-[#ee8434] text-xs font-bold hover:opacity-90 transition shrink-0">
             Cierres ›
           </button>
         </div>
@@ -1148,7 +454,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <h3 class="text-sm font-bold text-[#181a1f] dark:text-white">Cuotas en curso</h3>
               <p class="text-[11px] text-zinc-400">Avanzan automáticamente en cada resumen</p>
             </div>
-            <button type="button" onclick="openQuickAddModal('visa', true)" class="px-3 py-1.5 rounded-xl bg-[#fff3e8] dark:bg-[#2c221b] text-[#ee8434] text-xs font-bold hover:opacity-90 transition">
+            <button type="button" onclick="openQuickAddModal('visa', true)"
+              class="px-3 py-1.5 rounded-xl bg-[#fff3e8] dark:bg-[#2c221b] text-[#ee8434] text-xs font-bold hover:opacity-90 transition">
               + Agregar cuota
             </button>
           </div>
@@ -1170,7 +477,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
           <div id="recurring-fijos-list" class="classic-card rounded-[20px] divide-y divide-[#eceef2] dark:divide-[#2a2e37] overflow-hidden"></div>
 
-          <button type="button" onclick="openRecurringModal()" class="w-full py-3 rounded-2xl bg-[#e8eaee] dark:bg-[#22252b] text-[#181a1f] dark:text-zinc-200 font-semibold text-xs hover:opacity-90 transition">
+          <button type="button" onclick="openRecurringModal()"
+            class="w-full py-3 rounded-2xl bg-[#e8eaee] dark:bg-[#22252b] text-[#181a1f] dark:text-zinc-200 font-semibold text-xs hover:opacity-90 transition">
             + Agregar fijo
           </button>
         </div>
@@ -1187,7 +495,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
           <div id="debts-list" class="classic-card rounded-[20px] divide-y divide-[#eceef2] dark:divide-[#2a2e37] overflow-hidden"></div>
 
-          <button type="button" onclick="openDebtModal()" class="w-full py-3 rounded-2xl bg-[#e8eaee] dark:bg-[#22252b] text-[#181a1f] dark:text-zinc-200 font-semibold text-xs hover:opacity-90 transition">
+          <button type="button" onclick="openDebtModal()"
+            class="w-full py-3 rounded-2xl bg-[#e8eaee] dark:bg-[#22252b] text-[#181a1f] dark:text-zinc-200 font-semibold text-xs hover:opacity-90 transition">
             + Agregar deuda o préstamo
           </button>
         </div>
@@ -1214,12 +523,15 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <div class="w-9 h-9 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] flex items-center justify-center text-zinc-600 dark:text-zinc-300 font-bold shrink-0">💼</div>
                     <div class="min-w-0">
                       <label for="prof-sueldo" class="text-[11px] text-zinc-400 block">Sueldo base</label>
-                      <input id="prof-sueldo" type="number" step="1000" required="" oninput="previewProfileIncomeLive()" onchange="saveProfileIncomeSilent()" class="bg-transparent mono-num font-bold text-sm text-[#181a1f] dark:text-white focus:outline-none w-36">
+                      <input id="prof-sueldo" type="number" step="1000" required oninput="previewProfileIncomeLive()" onchange="saveProfileIncomeSilent()"
+                        class="bg-transparent mono-num font-bold text-sm text-[#181a1f] dark:text-white focus:outline-none w-36" />
                     </div>
                   </div>
                   <div class="flex items-center gap-1.5 shrink-0">
-                    <input id="prof-sueldo-fecha" type="text" placeholder="Fecha cobro" onchange="saveSueldoCobroDate(this.value)" class="w-20 px-2 py-1 rounded-lg bg-[#f4f5f7] dark:bg-[#252830] mono-num text-[10px] text-center text-[#181a1f] dark:text-white focus:outline-none">
-                    <button type="button" id="btn-prof-sueldo-cobrado" onclick="toggleSueldoCobrado()" class="px-2.5 py-1 rounded-xl bg-[#e8f3ec] dark:bg-[#192620] text-[#1f7a4c] dark:text-[#4ade80] border border-[#cde3d5] dark:border-[#263c31] text-[10px] font-bold">
+                    <input id="prof-sueldo-fecha" type="text" placeholder="Fecha cobro" onchange="saveSueldoCobroDate(this.value)"
+                      class="w-20 px-2 py-1 rounded-lg bg-[#f4f5f7] dark:bg-[#252830] mono-num text-[10px] text-center text-[#181a1f] dark:text-white focus:outline-none" />
+                    <button type="button" id="btn-prof-sueldo-cobrado" onclick="toggleSueldoCobrado()"
+                      class="px-2.5 py-1 rounded-xl bg-[#e8f3ec] dark:bg-[#192620] text-[#1f7a4c] dark:text-[#4ade80] border border-[#cde3d5] dark:border-[#263c31] text-[10px] font-bold">
                       ✓ Cobrado
                     </button>
                   </div>
@@ -1247,12 +559,15 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                       <span id="prof-hs50-sub" class="mono-num text-[11px] font-bold text-[#1f7a4c] dark:text-[#4ade80]">$ 0</span>
                     </div>
                     <div class="flex items-baseline gap-1">
-                      <input id="prof-hs-real" type="number" step="0.5" min="0" required="" oninput="previewProfileIncomeLive()" onchange="saveProfileIncomeSilent()" class="bg-transparent mono-num font-extrabold text-sm text-[#181a1f] dark:text-white focus:outline-none w-full">
+                      <input id="prof-hs-real" type="number" step="0.5" min="0" required oninput="previewProfileIncomeLive()" onchange="saveProfileIncomeSilent()"
+                        class="bg-transparent mono-num font-extrabold text-sm text-[#181a1f] dark:text-white focus:outline-none w-full" />
                       <span class="text-[10px] text-zinc-400">hs</span>
                     </div>
                     <div class="flex items-center justify-between gap-1.5 pt-1 border-t border-black/5 dark:border-white/5">
-                      <input id="prof-hs50-fecha" type="text" placeholder="Fecha cobro" onchange="saveHsCobroDate('50', this.value)" class="w-20 px-1.5 py-1 rounded-lg bg-white dark:bg-[#181b20] mono-num text-[10px] text-[#181a1f] dark:text-white focus:outline-none">
-                      <button type="button" id="btn-hs50-cobradas" onclick="toggleHsCobradas('50')" class="px-2 py-1 rounded-lg bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30 text-[10px] font-bold shrink-0">
+                      <input id="prof-hs50-fecha" type="text" placeholder="Fecha cobro" onchange="saveHsCobroDate('50', this.value)"
+                        class="w-20 px-1.5 py-1 rounded-lg bg-white dark:bg-[#181b20] mono-num text-[10px] text-[#181a1f] dark:text-white focus:outline-none" />
+                      <button type="button" id="btn-hs50-cobradas" onclick="toggleHsCobradas('50')"
+                        class="px-2 py-1 rounded-lg bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30 text-[10px] font-bold shrink-0">
                         ⏳ Por cobrar
                       </button>
                     </div>
@@ -1265,12 +580,15 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                       <span id="prof-hs100-sub" class="mono-num text-[11px] font-bold text-[#1f7a4c] dark:text-[#4ade80]">$ 0</span>
                     </div>
                     <div class="flex items-baseline gap-1">
-                      <input id="prof-hs-100" type="number" step="0.5" min="0" value="0" oninput="previewProfileIncomeLive()" onchange="saveProfileIncomeSilent()" class="bg-transparent mono-num font-extrabold text-sm text-[#181a1f] dark:text-white focus:outline-none w-full">
+                      <input id="prof-hs-100" type="number" step="0.5" min="0" value="0" oninput="previewProfileIncomeLive()" onchange="saveProfileIncomeSilent()"
+                        class="bg-transparent mono-num font-extrabold text-sm text-[#181a1f] dark:text-white focus:outline-none w-full" />
                       <span class="text-[10px] text-zinc-400">hs</span>
                     </div>
                     <div class="flex items-center justify-between gap-1.5 pt-1 border-t border-black/5 dark:border-white/5">
-                      <input id="prof-hs100-fecha" type="text" placeholder="Fecha cobro" onchange="saveHsCobroDate('100', this.value)" class="w-20 px-1.5 py-1 rounded-lg bg-white dark:bg-[#181b20] mono-num text-[10px] text-[#181a1f] dark:text-white focus:outline-none">
-                      <button type="button" id="btn-hs100-cobradas" onclick="toggleHsCobradas('100')" class="px-2 py-1 rounded-lg bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30 text-[10px] font-bold shrink-0">
+                      <input id="prof-hs100-fecha" type="text" placeholder="Fecha cobro" onchange="saveHsCobroDate('100', this.value)"
+                        class="w-20 px-1.5 py-1 rounded-lg bg-white dark:bg-[#181b20] mono-num text-[10px] text-[#181a1f] dark:text-white focus:outline-none" />
+                      <button type="button" id="btn-hs100-cobradas" onclick="toggleHsCobradas('100')"
+                        class="px-2 py-1 rounded-lg bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-500/30 text-[10px] font-bold shrink-0">
                         ⏳ Por cobrar
                       </button>
                     </div>
@@ -1297,22 +615,26 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <!-- Mini formulario para sumar un nuevo ingreso extra -->
                 <div class="p-2.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] space-y-2">
                   <div class="grid grid-cols-1 sm:grid-cols-12 gap-1.5">
-                    <input id="new-extra-inc-desc" type="text" placeholder="Concepto (ej: Bono, venta, trabajo extra...)" class="sm:col-span-5 px-2.5 py-1.5 rounded-lg bg-white dark:bg-[#181b20] text-xs text-[#181a1f] dark:text-white focus:outline-none">
-                    <input id="new-extra-inc-amount" type="number" step="500" min="0" placeholder="Monto $" class="sm:col-span-3 px-2.5 py-1.5 rounded-lg bg-white dark:bg-[#181b20] mono-num font-bold text-xs text-[#181a1f] dark:text-white focus:outline-none">
-                    <input id="new-extra-inc-date" type="text" placeholder="Fecha cobro (opc.)" class="sm:col-span-4 px-2.5 py-1.5 rounded-lg bg-white dark:bg-[#181b20] mono-num text-[11px] text-[#181a1f] dark:text-white focus:outline-none">
+                    <input id="new-extra-inc-desc" type="text" placeholder="Concepto (ej: Bono, venta, trabajo extra...)"
+                      class="sm:col-span-5 px-2.5 py-1.5 rounded-lg bg-white dark:bg-[#181b20] text-xs text-[#181a1f] dark:text-white focus:outline-none" />
+                    <input id="new-extra-inc-amount" type="number" step="500" min="0" placeholder="Monto $"
+                      class="sm:col-span-3 px-2.5 py-1.5 rounded-lg bg-white dark:bg-[#181b20] mono-num font-bold text-xs text-[#181a1f] dark:text-white focus:outline-none" />
+                    <input id="new-extra-inc-date" type="text" placeholder="Fecha cobro (opc.)"
+                      class="sm:col-span-4 px-2.5 py-1.5 rounded-lg bg-white dark:bg-[#181b20] mono-num text-[11px] text-[#181a1f] dark:text-white focus:outline-none" />
                   </div>
                   <div class="flex items-center justify-between gap-2">
                     <label class="flex items-center gap-1.5 text-[11px] text-zinc-600 dark:text-zinc-300 cursor-pointer">
-                      <input id="new-extra-inc-cobrado" type="checkbox" class="accent-[#ee8434] rounded">
+                      <input id="new-extra-inc-cobrado" type="checkbox" class="accent-[#ee8434] rounded" />
                       <span>Ya lo cobré (sumar a mi saldo hoy)</span>
                     </label>
-                    <button type="button" onclick="addExtraIncomeItemFromProfile()" class="px-3 py-1.5 rounded-xl bg-[#ee8434] hover:bg-[#db6c1e] text-white font-bold text-[11px] shrink-0 transition">
+                    <button type="button" onclick="addExtraIncomeItemFromProfile()"
+                      class="px-3 py-1.5 rounded-xl bg-[#ee8434] hover:bg-[#db6c1e] text-white font-bold text-[11px] shrink-0 transition">
                       + Sumar ingreso extra
                     </button>
                   </div>
                 </div>
                 <!-- Input oculto de compatibilidad -->
-                <input id="prof-reintegro" type="hidden" value="0">
+                <input id="prof-reintegro" type="hidden" value="0" />
               </div>
 
               <!-- Devolución de gastos (automática desde gastos devueltos + ajuste manual opcional) -->
@@ -1336,7 +658,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                   <label for="prof-devolucion-manual" class="text-[10px] text-zinc-500 dark:text-zinc-400">Devolución extra manual (sin gasto asociado):</label>
                   <div class="flex items-center gap-1 shrink-0">
                     <span class="text-[10px] text-zinc-400">$</span>
-                    <input id="prof-devolucion-manual" type="number" step="500" value="0" oninput="previewProfileIncomeLive()" onchange="saveProfileIncomeSilent()" class="bg-transparent mono-num font-bold text-xs text-[#181a1f] dark:text-white text-right focus:outline-none w-24">
+                    <input id="prof-devolucion-manual" type="number" step="500" value="0" oninput="previewProfileIncomeLive()" onchange="saveProfileIncomeSilent()"
+                      class="bg-transparent mono-num font-bold text-xs text-[#181a1f] dark:text-white text-right focus:outline-none w-24" />
                   </div>
                 </div>
               </div>
@@ -1347,7 +670,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                   <div class="w-9 h-9 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] flex items-center justify-center text-zinc-600 dark:text-zinc-300 font-bold shrink-0">🏦</div>
                   <div class="min-w-0">
                     <label for="prof-balance" class="text-[11px] text-zinc-400 block">Balance inicial</label>
-                    <input id="prof-balance" type="number" step="500" required="" oninput="previewProfileIncomeLive()" onchange="saveProfileIncomeSilent()" class="bg-transparent mono-num font-bold text-sm text-[#181a1f] dark:text-white focus:outline-none w-36">
+                    <input id="prof-balance" type="number" step="500" required oninput="previewProfileIncomeLive()" onchange="saveProfileIncomeSilent()"
+                      class="bg-transparent mono-num font-bold text-sm text-[#181a1f] dark:text-white focus:outline-none w-36" />
                   </div>
                 </div>
                 <span class="text-[11px] text-zinc-400 shrink-0">ARS</span>
@@ -1361,7 +685,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <div class="min-w-0">
                       <label for="prof-usd-rate" class="text-[11px] text-zinc-400 block">Dólar Blue hoy (auto-actualizado)</label>
                       <div class="flex items-center gap-1.5">
-                        <input id="prof-usd-rate" type="number" step="1" required="" onchange="saveProfileIncomeSilent()" class="bg-transparent mono-num font-bold text-sm text-[#181a1f] dark:text-white focus:outline-none w-24">
+                        <input id="prof-usd-rate" type="number" step="1" required onchange="saveProfileIncomeSilent()"
+                          class="bg-transparent mono-num font-bold text-sm text-[#181a1f] dark:text-white focus:outline-none w-24" />
                         <button type="button" onclick="fetchDolarBlueAuto(true)" class="px-2 py-0.5 rounded-lg bg-[#fff3e8] dark:bg-[#2c221b] text-[#ee8434] font-bold text-[10px] hover:opacity-90 transition">
                           ↻ Blue hoy
                         </button>
@@ -1404,9 +729,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           </div>
 
           <form onsubmit="saveCategoryForm(event)" class="flex items-center gap-2">
-            <input type="hidden" id="cat-edit-id" value="">
-            <input id="cat-icon-input" type="text" maxlength="4" placeholder="🏷️" value="🏷️" class="w-11 text-center py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#141619] border border-[#e6e8ec] dark:border-[#2a2e37] text-sm">
-            <input id="cat-name-input" type="text" required="" placeholder="Nueva categoría..." class="flex-1 px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#141619] border border-[#e6e8ec] dark:border-[#2a2e37] text-xs font-medium">
+            <input type="hidden" id="cat-edit-id" value="" />
+            <input id="cat-icon-input" type="text" maxlength="4" placeholder="🏷️" value="🏷️"
+              class="w-11 text-center py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#141619] border border-[#e6e8ec] dark:border-[#2a2e37] text-sm" />
+            <input id="cat-name-input" type="text" required placeholder="Nueva categoría..."
+              class="flex-1 px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#141619] border border-[#e6e8ec] dark:border-[#2a2e37] text-xs font-medium" />
             <button type="submit" id="cat-submit-btn" class="px-3.5 py-2 rounded-xl bg-[#ee8434] text-white font-bold text-xs shrink-0 hover:bg-[#db6c1e] transition">
               + Agregar
             </button>
@@ -1473,7 +800,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     </main>
 
     <!-- ==================== BOTÓN FLOTANTE "+" CIRCULAR TERRACOTA (IGUAL A REFERENCIA) ==================== -->
-    <button type="button" id="fab-quick-add" onclick="openQuickAddModal()" aria-label="Nuevo gasto" class="fixed bottom-20 right-5 sm:right-[calc(50%-12.5rem)] z-40 w-13 h-13 w-[52px] h-[52px] rounded-full bg-[#ee8434] hover:bg-[#db6c1e] text-white flex items-center justify-center shadow-lg shadow-[#ee8434]/30 hover:scale-105 active:scale-95 transition-all">
+    <button type="button" id="fab-quick-add" onclick="openQuickAddModal()" aria-label="Nuevo gasto"
+      class="fixed bottom-20 right-5 sm:right-[calc(50%-12.5rem)] z-40 w-13 h-13 w-[52px] h-[52px] rounded-full bg-[#ee8434] hover:bg-[#db6c1e] text-white flex items-center justify-center shadow-lg shadow-[#ee8434]/30 hover:scale-105 active:scale-95 transition-all">
       <svg class="w-6 h-6 stroke-[2.5]" viewBox="0 0 24 24" fill="none" stroke="currentColor">
         <line x1="12" y1="5" x2="12" y2="19"></line>
         <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -1483,14 +811,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     <!-- ==================== NAVEGACIÓN INFERIOR CLÁSICA ==================== -->
     <nav class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-white/95 dark:bg-[#181b20]/95 backdrop-blur-md border-t border-[#e6e8ec] dark:border-[#2a2e37] px-2 py-1.5">
       <div class="grid grid-cols-4 gap-1">
-        <button type="button" id="nav-resumen" onclick="switchTab('resumen')" class="flex flex-col items-center justify-center py-1 rounded-xl text-[#ee8434] font-semibold transition">
+        <button type="button" id="nav-resumen" onclick="switchTab('resumen')"
+          class="flex flex-col items-center justify-center py-1 rounded-xl text-[#ee8434] font-semibold transition">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1V9.5z"></path>
           </svg>
           <span class="text-[10px] mt-0.5">Resumen</span>
         </button>
 
-        <button type="button" id="nav-tarjetas" onclick="switchTab('tarjetas')" class="flex flex-col items-center justify-center py-1 rounded-xl text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-200 font-medium transition">
+        <button type="button" id="nav-tarjetas" onclick="switchTab('tarjetas')"
+          class="flex flex-col items-center justify-center py-1 rounded-xl text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-200 font-medium transition">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <rect x="2" y="5" width="20" height="14" rx="2"></rect>
             <line x1="2" y1="10" x2="22" y2="10"></line>
@@ -1498,7 +828,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <span class="text-[10px] mt-0.5">Tarjetas</span>
         </button>
 
-        <button type="button" id="nav-fijos" onclick="switchTab('fijos')" class="flex flex-col items-center justify-center py-1 rounded-xl text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-200 font-medium transition">
+        <button type="button" id="nav-fijos" onclick="switchTab('fijos')"
+          class="flex flex-col items-center justify-center py-1 rounded-xl text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-200 font-medium transition">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <rect x="3" y="4" width="18" height="16" rx="2"></rect>
             <line x1="7" y1="9" x2="17" y2="9"></line>
@@ -1507,7 +838,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <span class="text-[10px] mt-0.5">Fijos y Deudas</span>
         </button>
 
-        <button type="button" id="nav-perfil" onclick="switchTab('perfil')" class="flex flex-col items-center justify-center py-1 rounded-xl text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-200 font-medium transition">
+        <button type="button" id="nav-perfil" onclick="switchTab('perfil')"
+          class="flex flex-col items-center justify-center py-1 rounded-xl text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-200 font-medium transition">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
             <circle cx="12" cy="7" r="4"></circle>
@@ -1535,14 +867,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       </div>
 
       <form id="form-quick-add" onsubmit="saveTransactionForm(event)" class="space-y-2.5">
-        <input type="hidden" id="tx-edit-id" value="">
-        <input type="hidden" id="tx-edit-cuota-group-id" value="">
+        <input type="hidden" id="tx-edit-id" value="" />
+        <input type="hidden" id="tx-edit-cuota-group-id" value="" />
 
         <!-- Visor de monto limpio estilo referencia ($ 45.000) -->
         <div class="classic-card rounded-2xl px-4 py-3 flex items-center justify-between">
           <div class="flex items-baseline gap-1.5 flex-1">
             <span id="quick-currency-symbol" class="mono-num text-2xl font-bold text-[#181a1f] dark:text-white">$</span>
-            <input id="tx-amount-input" type="text" inputmode="decimal" placeholder="0" required="" oninput="onAmountInputChanged()" class="w-full bg-transparent mono-num text-2xl font-extrabold text-[#181a1f] dark:text-white focus:outline-none">
+            <input id="tx-amount-input" type="text" inputmode="decimal" placeholder="0" required
+              oninput="onAmountInputChanged()"
+              class="w-full bg-transparent mono-num text-2xl font-extrabold text-[#181a1f] dark:text-white focus:outline-none" />
           </div>
           <button type="button" onclick="tapKeypad('BACK')" class="text-zinc-400 hover:text-zinc-600 p-1" title="Borrar dígito">⌫</button>
         </div>
@@ -1551,7 +885,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <div class="flex items-center justify-between gap-2">
             <div class="flex items-center gap-1.5">
               <span id="tx-usd-rate-label" class="text-zinc-500 font-medium">Dólar Blue aplicable:</span>
-              <input id="tx-usd-rate" type="number" step="1" value="1540" oninput="onAmountInputChanged()" class="w-20 px-2 py-0.5 rounded bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold">
+              <input id="tx-usd-rate" type="number" step="1" value="1540" oninput="onAmountInputChanged()"
+                class="w-20 px-2 py-0.5 rounded bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold" />
             </div>
             <div class="font-bold text-[#1f7a4c] dark:text-[#4ade80] mono-num" id="tx-usd-ars-preview">= $ 0,00 ARS</div>
           </div>
@@ -1562,30 +897,36 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
         <!-- Descripción -->
         <div class="classic-card rounded-2xl px-4 py-2.5">
-          <input id="tx-desc-input" type="text" placeholder="Descripción (ej. Supermercado)" required="" class="w-full bg-transparent text-sm font-medium text-[#181a1f] dark:text-white placeholder-zinc-400 focus:outline-none">
+          <input id="tx-desc-input" type="text" placeholder="Descripción (ej. Supermercado)" required
+            class="w-full bg-transparent text-sm font-medium text-[#181a1f] dark:text-white placeholder-zinc-400 focus:outline-none" />
         </div>
 
         <!-- Selector de Medio de Pago en píldoras (Activo en Terracota #ee8434 igual a pantalla 2) -->
         <div class="flex items-center gap-2 pt-0.5">
-          <button type="button" id="pm-btn-visa" onclick="selectPaymentMethod('visa')" class="flex-1 py-2 px-3 rounded-full font-semibold text-xs transition">
+          <button type="button" id="pm-btn-visa" onclick="selectPaymentMethod('visa')"
+            class="flex-1 py-2 px-3 rounded-full font-semibold text-xs transition">
             Visa
           </button>
-          <button type="button" id="pm-btn-master" onclick="selectPaymentMethod('master')" class="flex-1 py-2 px-3 rounded-full font-semibold text-xs transition">
+          <button type="button" id="pm-btn-master" onclick="selectPaymentMethod('master')"
+            class="flex-1 py-2 px-3 rounded-full font-semibold text-xs transition">
             Master
           </button>
-          <button type="button" id="pm-btn-efectivo" onclick="selectPaymentMethod('efectivo')" class="flex-1 py-2 px-3 rounded-full font-semibold text-xs transition">
+          <button type="button" id="pm-btn-efectivo" onclick="selectPaymentMethod('efectivo')"
+            class="flex-1 py-2 px-3 rounded-full font-semibold text-xs transition">
             Efectivo / Débito
           </button>
         </div>
 
         <!-- Selector de Estado: Ya pagado vs Gasto previsto (todavía no lo pagué) para cualquier método -->
         <div class="classic-card rounded-2xl p-2 space-y-1.5">
-          <input type="checkbox" id="tx-is-planned" class="hidden">
+          <input type="checkbox" id="tx-is-planned" class="hidden" />
           <div class="grid grid-cols-2 gap-1.5">
-            <button type="button" id="tx-status-btn-paid" onclick="setQuickPlannedState(false)" class="py-2 px-2.5 rounded-xl font-bold text-xs transition bg-[#1f7a4c] text-white">
+            <button type="button" id="tx-status-btn-paid" onclick="setQuickPlannedState(false)"
+              class="py-2 px-2.5 rounded-xl font-bold text-xs transition bg-[#1f7a4c] text-white">
               ✓ Ya lo pagué / hice
             </button>
-            <button type="button" id="tx-status-btn-planned" onclick="setQuickPlannedState(true)" class="py-2 px-2.5 rounded-xl font-bold text-xs transition bg-[#f4f5f7] dark:bg-[#252830] text-zinc-600 dark:text-zinc-300">
+            <button type="button" id="tx-status-btn-planned" onclick="setQuickPlannedState(true)"
+              class="py-2 px-2.5 rounded-xl font-bold text-xs transition bg-[#f4f5f7] dark:bg-[#252830] text-zinc-600 dark:text-zinc-300">
               ⏳ Previsto (no pagado)
             </button>
           </div>
@@ -1601,7 +942,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           </div>
           <div class="classic-card rounded-2xl px-3 py-2 flex items-center gap-2">
             <span class="text-zinc-400 text-xs">📅</span>
-            <input id="tx-date-input" type="text" placeholder="20/10/2026" oninput="onTxDateInput(this)" class="w-full bg-transparent text-xs mono-num font-medium text-[#181a1f] dark:text-white focus:outline-none">
+            <input id="tx-date-input" type="text" placeholder="20/10/2026" oninput="onTxDateInput(this)"
+              class="w-full bg-transparent text-xs mono-num font-medium text-[#181a1f] dark:text-white focus:outline-none" />
           </div>
         </div>
 
@@ -1614,18 +956,20 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <div id="cuota-wrapper-box" class="classic-card rounded-2xl px-3.5 py-2.5">
           <div class="flex items-center justify-between">
             <span class="text-xs font-medium text-[#181a1f] dark:text-zinc-200">Compra en cuotas</span>
-            <input id="tx-is-cuota" type="checkbox" onchange="toggleCuotaFields()" class="w-4 h-4 accent-[#ee8434] rounded">
+            <input id="tx-is-cuota" type="checkbox" onchange="toggleCuotaFields()" class="w-4 h-4 accent-[#ee8434] rounded" />
           </div>
 
           <div id="cuota-fields-box" class="hidden mt-2.5 pt-2.5 border-t border-[#eceef2] dark:border-[#2a2e37] space-y-2">
             <div class="grid grid-cols-2 gap-2">
               <div>
                 <label for="tx-cuota-actual" class="block text-[10px] text-zinc-400">Cuota actual</label>
-                <input id="tx-cuota-actual" type="number" min="1" max="60" value="1" oninput="updateCuotaPreviewText()" class="mt-1 w-full px-2.5 py-1.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num text-xs font-bold">
+                <input id="tx-cuota-actual" type="number" min="1" max="60" value="1" oninput="updateCuotaPreviewText()"
+                  class="mt-1 w-full px-2.5 py-1.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num text-xs font-bold" />
               </div>
               <div>
                 <label for="tx-cuota-total" class="block text-[10px] text-zinc-400">Cantidad de cuotas</label>
-                <input id="tx-cuota-total" type="number" min="2" max="60" value="6" oninput="updateCuotaPreviewText()" class="mt-1 w-full px-2.5 py-1.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num text-xs font-bold">
+                <input id="tx-cuota-total" type="number" min="2" max="60" value="6" oninput="updateCuotaPreviewText()"
+                  class="mt-1 w-full px-2.5 py-1.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num text-xs font-bold" />
               </div>
             </div>
             <p id="cuota-preview-Info" class="text-[11px] text-zinc-500"></p>
@@ -1636,18 +980,21 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <div id="refund-wrapper-box" class="classic-card rounded-2xl px-3.5 py-2.5">
           <div class="flex items-center justify-between">
             <span class="text-xs font-medium text-[#181a1f] dark:text-zinc-200">🔄 Me tienen que devolver (entero o una parte)</span>
-            <input id="tx-has-refund" type="checkbox" onchange="toggleRefundFields()" class="w-4 h-4 accent-[#ee8434] rounded">
+            <input id="tx-has-refund" type="checkbox" onchange="toggleRefundFields()" class="w-4 h-4 accent-[#ee8434] rounded" />
           </div>
 
           <div id="refund-fields-box" class="hidden mt-2.5 pt-2.5 border-t border-[#eceef2] dark:border-[#2a2e37] space-y-2.5">
             <div class="grid grid-cols-3 gap-1.5">
-              <button type="button" id="ref-mode-full" onclick="setRefundMode('full')" class="py-1.5 px-2 rounded-xl text-[11px] font-bold transition bg-[#ee8434] text-white">
+              <button type="button" id="ref-mode-full" onclick="setRefundMode('full')"
+                class="py-1.5 px-2 rounded-xl text-[11px] font-bold transition bg-[#ee8434] text-white">
                 Entero (100%)
               </button>
-              <button type="button" id="ref-mode-half" onclick="setRefundMode('half')" class="py-1.5 px-2 rounded-xl text-[11px] font-bold transition bg-[#f4f5f7] dark:bg-[#252830] text-zinc-600 dark:text-zinc-300">
+              <button type="button" id="ref-mode-half" onclick="setRefundMode('half')"
+                class="py-1.5 px-2 rounded-xl text-[11px] font-bold transition bg-[#f4f5f7] dark:bg-[#252830] text-zinc-600 dark:text-zinc-300">
                 Mitad (50%)
               </button>
-              <button type="button" id="ref-mode-custom" onclick="setRefundMode('custom')" class="py-1.5 px-2 rounded-xl text-[11px] font-bold transition bg-[#f4f5f7] dark:bg-[#252830] text-zinc-600 dark:text-zinc-300">
+              <button type="button" id="ref-mode-custom" onclick="setRefundMode('custom')"
+                class="py-1.5 px-2 rounded-xl text-[11px] font-bold transition bg-[#f4f5f7] dark:bg-[#252830] text-zinc-600 dark:text-zinc-300">
                 Otra parte ($)
               </button>
             </div>
@@ -1656,7 +1003,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               <label for="tx-refund-amount" class="text-[11px] text-zinc-500 dark:text-zinc-400">Monto a devolver (ARS):</label>
               <div class="flex items-center gap-1">
                 <span class="mono-num text-xs font-bold text-[#181a1f] dark:text-white">$</span>
-                <input id="tx-refund-amount" type="number" step="100" min="0" placeholder="0" oninput="onManualRefundAmountInput()" class="w-28 text-right bg-transparent mono-num text-xs font-extrabold text-[#181a1f] dark:text-white focus:outline-none">
+                <input id="tx-refund-amount" type="number" step="100" min="0" placeholder="0"
+                  oninput="onManualRefundAmountInput()"
+                  class="w-28 text-right bg-transparent mono-num text-xs font-extrabold text-[#181a1f] dark:text-white focus:outline-none" />
               </div>
             </div>
 
@@ -1665,7 +1014,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <div class="text-xs font-bold text-[#1f7a4c] dark:text-[#4ade80]">✓ Ya me lo devolvieron</div>
                 <div class="text-[10px] text-[#2f523f] dark:text-zinc-300">Si lo marcás, suma este importe a tus ingresos del mes</div>
               </div>
-              <input id="tx-refund-received" type="checkbox" class="w-4 h-4 accent-[#1f7a4c] rounded shrink-0">
+              <input id="tx-refund-received" type="checkbox" class="w-4 h-4 accent-[#1f7a4c] rounded shrink-0" />
             </label>
           </div>
         </div>
@@ -1721,11 +1070,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <div class="grid grid-cols-2 gap-2.5">
             <div>
               <label for="close-visa-date" class="block text-[10px] text-zinc-400 mb-1">Fecha de Cierre</label>
-              <input id="close-visa-date" type="text" required="" placeholder="24/10/2026" oninput="updateClosingModalTargetInfo('visa')" class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold">
+              <input id="close-visa-date" type="text" required placeholder="24/10/2026" oninput="updateClosingModalTargetInfo('visa')"
+                class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold" />
             </div>
             <div>
               <label for="due-visa-date" class="block text-[10px] text-zinc-400 mb-1">Fecha Vencimiento (Pago)</label>
-              <input id="due-visa-date" type="text" required="" placeholder="06/11/2026" oninput="updateClosingModalTargetInfo('visa')" class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold">
+              <input id="due-visa-date" type="text" required placeholder="06/11/2026" oninput="updateClosingModalTargetInfo('visa')"
+                class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold" />
             </div>
           </div>
         </div>
@@ -1738,11 +1089,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <div class="grid grid-cols-2 gap-2.5">
             <div>
               <label for="close-master-date" class="block text-[10px] text-zinc-400 mb-1">Fecha de Cierre</label>
-              <input id="close-master-date" type="text" required="" placeholder="22/10/2026" oninput="updateClosingModalTargetInfo('master')" class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold">
+              <input id="close-master-date" type="text" required placeholder="22/10/2026" oninput="updateClosingModalTargetInfo('master')"
+                class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold" />
             </div>
             <div>
               <label for="due-master-date" class="block text-[10px] text-zinc-400 mb-1">Fecha Vencimiento (Pago)</label>
-              <input id="due-master-date" type="text" required="" placeholder="04/11/2026" oninput="updateClosingModalTargetInfo('master')" class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold">
+              <input id="due-master-date" type="text" required placeholder="04/11/2026" oninput="updateClosingModalTargetInfo('master')"
+                class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold" />
             </div>
           </div>
         </div>
@@ -1752,14 +1105,14 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             ¿Por qué estás modificando la fecha de cierre?
           </div>
           <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] cursor-pointer">
-            <input type="radio" name="cycle_change_mode" id="cycle-mode-keep" value="keep" checked="" onchange="updateClosingModalTargetInfo()" class="mt-0.5 accent-[#ee8434]">
+            <input type="radio" name="cycle_change_mode" id="cycle-mode-keep" value="keep" checked onchange="updateClosingModalTargetInfo()" class="mt-0.5 accent-[#ee8434]" />
             <div>
               <div id="cycle-mode-keep-title" class="font-semibold text-[#181a1f] dark:text-white">Únicamente modifiqué la fecha (continúa el ciclo actual)</div>
               <div id="cycle-mode-keep-sub" class="text-[11px] text-zinc-500">Solo actualiza la tarjeta modificada sin cerrar el resumen actual.</div>
             </div>
           </label>
           <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] cursor-pointer">
-            <input type="radio" name="cycle_change_mode" id="cycle-mode-new" value="new_cycle" onchange="updateClosingModalTargetInfo()" class="mt-0.5 accent-[#ee8434]">
+            <input type="radio" name="cycle_change_mode" id="cycle-mode-new" value="new_cycle" onchange="updateClosingModalTargetInfo()" class="mt-0.5 accent-[#ee8434]" />
             <div class="flex-1">
               <div id="cycle-mode-new-title" class="font-semibold text-[#ee8434]">Ya cerró la tarjeta: iniciar un nuevo ciclo (solo en la modificada)</div>
               <div id="cycle-mode-new-sub" class="text-[11px] text-zinc-500">Cierra únicamente el ciclo de la tarjeta que modificaste y deja la otra sin cambios.</div>
@@ -1790,15 +1143,17 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       </div>
 
       <form onsubmit="saveRecurringForm(event)" class="space-y-3 mt-3 text-xs">
-        <input type="hidden" id="rec-edit-id" value="">
+        <input type="hidden" id="rec-edit-id" value="" />
         <div>
           <label for="rec-desc" class="block font-semibold text-zinc-400 text-[11px] mb-1">Descripción</label>
-          <input id="rec-desc" type="text" required="" placeholder="Ej: Cochera, Inglés, Alquiler" class="w-full px-3.5 py-2.5 rounded-xl classic-card font-semibold text-sm">
+          <input id="rec-desc" type="text" required placeholder="Ej: Cochera, Inglés, Alquiler"
+            class="w-full px-3.5 py-2.5 rounded-xl classic-card font-semibold text-sm" />
         </div>
         <div class="grid grid-cols-2 gap-2.5">
           <div>
             <label for="rec-amount" class="block font-semibold text-zinc-400 text-[11px] mb-1">Monto mensual (ARS)</label>
-            <input id="rec-amount" type="number" step="500" required="" placeholder="52000" class="w-full px-3.5 py-2.5 rounded-xl classic-card mono-num font-bold text-sm">
+            <input id="rec-amount" type="number" step="500" required placeholder="52000"
+              class="w-full px-3.5 py-2.5 rounded-xl classic-card mono-num font-bold text-sm" />
           </div>
           <div>
             <label for="rec-scope" class="block font-semibold text-zinc-400 text-[11px] mb-1">Medio de cobro</label>
@@ -1832,19 +1187,22 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       </div>
 
       <form onsubmit="saveDebtForm(event)" class="space-y-3 mt-3 text-xs">
-        <input type="hidden" id="debt-edit-id" value="">
+        <input type="hidden" id="debt-edit-id" value="" />
         <div>
           <label for="debt-name" class="block font-semibold text-zinc-400 text-[11px] mb-1">Concepto</label>
-          <input id="debt-name" type="text" required="" placeholder="Ej: Préstamo personal" class="w-full px-3.5 py-2.5 rounded-xl classic-card font-semibold text-sm">
+          <input id="debt-name" type="text" required placeholder="Ej: Préstamo personal"
+            class="w-full px-3.5 py-2.5 rounded-xl classic-card font-semibold text-sm" />
         </div>
         <div class="grid grid-cols-3 gap-2">
           <div>
             <label for="debt-cuota" class="block font-semibold text-zinc-400 text-[11px] mb-1">Cuota mensual</label>
-            <input id="debt-cuota" type="number" step="1000" required="" placeholder="278000" class="w-full px-3 py-2 rounded-xl classic-card mono-num font-bold text-sm">
+            <input id="debt-cuota" type="number" step="1000" required placeholder="278000"
+              class="w-full px-3 py-2 rounded-xl classic-card mono-num font-bold text-sm" />
           </div>
           <div>
             <label for="debt-saldo" class="block font-semibold text-zinc-400 text-[11px] mb-1">Saldo total</label>
-            <input id="debt-saldo" type="number" step="1000" required="" placeholder="834000" class="w-full px-3 py-2 rounded-xl classic-card mono-num font-bold text-sm">
+            <input id="debt-saldo" type="number" step="1000" required placeholder="834000"
+              class="w-full px-3 py-2 rounded-xl classic-card mono-num font-bold text-sm" />
           </div>
           <div>
             <label for="debt-tipo" class="block font-semibold text-zinc-400 text-[11px] mb-1">Tipo</label>
@@ -1883,8 +1241,10 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <div>
           <label for="sb-email-input" class="block text-[10px] font-semibold text-zinc-400 uppercase mb-1">Tu Email único de guardado</label>
           <div class="flex gap-2">
-            <input id="sb-email-input" type="email" placeholder="tu@email.com" class="flex-1 px-3 py-2.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] text-xs font-semibold">
-            <button type="button" onclick="connectAndSendMagicLink()" class="px-3.5 py-2.5 rounded-xl bg-[#ee8434] hover:bg-[#db6c1e] text-white font-bold text-xs shrink-0 transition">
+            <input id="sb-email-input" type="email" placeholder="tu@email.com"
+              class="flex-1 px-3 py-2.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] text-xs font-semibold" />
+            <button type="button" onclick="connectAndSendMagicLink()"
+              class="px-3.5 py-2.5 rounded-xl bg-[#ee8434] hover:bg-[#db6c1e] text-white font-bold text-xs shrink-0 transition">
               Activar Email
             </button>
           </div>
@@ -1900,11 +1260,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <div class="space-y-2 mt-2.5 pt-2 border-t border-[#e6e8ec] dark:border-[#2a2e37]">
             <div>
               <label for="sb-url-input" class="block text-[10px] font-semibold text-zinc-400 uppercase mb-1">Supabase Project URL</label>
-              <input id="sb-url-input" type="url" placeholder="https://tu-proyecto.supabase.co" class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#252830] font-mono text-xs">
+              <input id="sb-url-input" type="url" placeholder="https://tu-proyecto.supabase.co"
+                class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#252830] font-mono text-xs" />
             </div>
             <div>
               <label for="sb-key-input" class="block text-[10px] font-semibold text-zinc-400 uppercase mb-1">Anon / Publishable Key (queda guardada fija)</label>
-              <input id="sb-key-input" type="password" placeholder="eyJhbGci... o sb_publishable_..." class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#252830] font-mono text-xs">
+              <input id="sb-key-input" type="password" placeholder="eyJhbGci... o sb_publishable_..."
+                class="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#252830] font-mono text-xs" />
             </div>
             <p class="text-[10px] text-zinc-400">
               💡 Si las cargás una vez acá y tocás <strong>Publicar en GitHub</strong>, quedan grabadas adentro del código para que nunca más tengas que escribirlas al actualizar.
@@ -1913,13 +1275,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </details>
 
         <div class="grid grid-cols-3 gap-2 pt-1">
-          <button type="button" onclick="pushFullStateToSupabase(true)" class="py-2 px-2.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] font-semibold text-[11px]">
+          <button type="button" onclick="pushFullStateToSupabase(true)"
+            class="py-2 px-2.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] font-semibold text-[11px]">
             ☁️ Subir ahora
           </button>
-          <button type="button" onclick="pullFromSupabaseCloud(true)" class="py-2 px-2.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] font-semibold text-[11px]">
+          <button type="button" onclick="pullFromSupabaseCloud(true)"
+            class="py-2 px-2.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] font-semibold text-[11px]">
             📥 Traer datos
           </button>
-          <button type="button" onclick="signOutSupabase()" class="py-2 px-2.5 rounded-xl bg-rose-500/10 text-rose-500 font-semibold text-[11px]">
+          <button type="button" onclick="signOutSupabase()"
+            class="py-2 px-2.5 rounded-xl bg-rose-500/10 text-rose-500 font-semibold text-[11px]">
             Desvincular
           </button>
         </div>
@@ -1939,7 +1304,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
               Copiar SQL
             </button>
           </div>
-          <textarea id="sql-migration-viewer" readonly="" rows="4" class="w-full p-2.5 rounded-xl bg-[#141619] text-zinc-300 font-mono text-[10px] focus:outline-none"></textarea>
+          <textarea id="sql-migration-viewer" readonly rows="4"
+            class="w-full p-2.5 rounded-xl bg-[#141619] text-zinc-300 font-mono text-[10px] focus:outline-none"></textarea>
         </div>
       </details>
     </div>
@@ -1963,26 +1329,30 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <div class="grid grid-cols-3 gap-2">
             <div class="col-span-2">
               <label for="gh-repo-input" class="block text-[10px] font-semibold uppercase text-zinc-400 mb-1">Repositorio</label>
-              <input id="gh-repo-input" type="text" required="" value="" placeholder="usuario/repositorio" class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] font-mono text-xs font-bold">
+              <input id="gh-repo-input" type="text" required value="" placeholder="usuario/repositorio"
+                class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] font-mono text-xs font-bold" />
             </div>
             <div>
               <label for="gh-branch-input" class="block text-[10px] font-semibold uppercase text-zinc-400 mb-1">Rama</label>
-              <input id="gh-branch-input" type="text" required="" value="" placeholder="main" class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] font-mono text-xs font-bold">
+              <input id="gh-branch-input" type="text" required value="" placeholder="main"
+                class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] font-mono text-xs font-bold" />
             </div>
           </div>
 
           <div>
             <label for="gh-token-input" class="block text-[10px] font-semibold uppercase text-zinc-400 mb-1">GitHub Personal Access Token (Ya precargado)</label>
-            <input id="gh-token-input" type="password" required="" placeholder="github_pat_..." class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] font-mono text-xs">
+            <input id="gh-token-input" type="password" required placeholder="github_pat_..."
+              class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] font-mono text-xs" />
           </div>
 
           <div>
             <label for="gh-commit-msg" class="block text-[10px] font-semibold uppercase text-zinc-400 mb-1">Mensaje del Commit</label>
-            <input id="gh-commit-msg" type="text" value="Actualización MangoAR PWA instalable + estética clásica" class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] text-xs">
+            <input id="gh-commit-msg" type="text" value="Actualización MangoAR PWA instalable + estética clásica"
+              class="w-full px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] text-xs" />
           </div>
 
           <label class="flex items-center gap-2 pt-1 cursor-pointer">
-            <input id="gh-include-all-files" type="checkbox" checked="" class="w-4 h-4 accent-[#ee8434] rounded">
+            <input id="gh-include-all-files" type="checkbox" checked class="w-4 h-4 accent-[#ee8434] rounded" />
             <span class="text-[11px] text-zinc-500">Subir también <code>manifest.json</code>, <code>sw.js</code>, <code>vercel.json</code> e íconos</span>
           </label>
         </div>
@@ -2531,6 +1901,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             }]
           : [];
       }
+      if (!Array.isArray(store.months[key].plata_destinada_items)) {
+        store.months[key].plata_destinada_items = [];
+      }
       return store.months[key];
     }
 
@@ -3067,6 +2440,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       const totalDescontadoMes = totalDescontadoHoy + totalCompromisosPendientes;
       const plataDisponibleReal = ingresosReal - totalDescontadoMes;
 
+      // Plata destinada / planes sin confirmar (no afecta "Tenés hoy", pero te muestra cuánto queda libre si reservás esa plata)
+      const plataDestinadaItems = Array.isArray(mData.plata_destinada_items) ? mData.plata_destinada_items : [];
+      const totalPlataDestinada = plataDestinadaItems
+        .filter((it) => it.apartar !== false)
+        .reduce((acc, it) => acc + (Number(it.monto_ars) || 0), 0);
+      const totalPlataDestinadaBorrador = plataDestinadaItems
+        .filter((it) => it.apartar === false)
+        .reduce((acc, it) => acc + (Number(it.monto_ars) || 0), 0);
+      const plataLibrePostDestinos = plataDisponibleReal - totalPlataDestinada;
+
       return {
         mData,
         valorHoraExtra: valorHora50,
@@ -3125,7 +2508,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         totalDescontadoHoy,
         plataEnCuentaHoy,
         totalDescontadoMes,
-        plataDisponibleReal
+        plataDisponibleReal,
+        plataDestinadaItems,
+        totalPlataDestinada,
+        totalPlataDestinadaBorrador,
+        plataLibrePostDestinos
       };
     }
 
@@ -3228,6 +2615,22 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           : 'mono-num text-lg sm:text-xl font-extrabold text-rose-600 dark:text-rose-400 mt-0.5';
       }
 
+      const destStrip = document.getElementById('hero-destinada-strip');
+      const destValEl = document.getElementById('hero-destinada-valor');
+      const librePostEl = document.getElementById('hero-libre-post-destinos');
+      if (destStrip && destValEl && librePostEl) {
+        if (snap.totalPlataDestinada > 0) {
+          destStrip.classList.remove('hidden');
+          destValEl.textContent = `- ${formatMoney(snap.totalPlataDestinada, false)}`;
+          librePostEl.textContent = formatMoney(snap.plataLibrePostDestinos, false);
+          librePostEl.className = snap.plataLibrePostDestinos >= 0
+            ? 'mono-num text-sm font-extrabold text-[#1f7a4c] dark:text-[#4ade80]'
+            : 'mono-num text-sm font-extrabold text-rose-600 dark:text-rose-400';
+        } else {
+          destStrip.classList.add('hidden');
+        }
+      }
+
       const refundsStrip = document.getElementById('hero-refunds-strip');
       if (refundsStrip) {
         if (snap.totalDevolucionGastos > 0 || snap.devolucionesGastosPendientes > 0) {
@@ -3275,6 +2678,196 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           ? `✓ ${labelText} marcado como pagado (descontado de tu saldo)`
           : `⏳ ${labelText} marcado como pendiente por pagar`
       );
+    }
+
+    let isAddAllocationOpen = false;
+    let pendingAllocationToConfirmId = null;
+
+    function toggleAddAllocationBox(forceState) {
+      isAddAllocationOpen = (forceState !== undefined) ? Boolean(forceState) : !isAddAllocationOpen;
+      renderAll();
+      if (isAddAllocationOpen) {
+        setTimeout(() => document.getElementById('new-alloc-desc')?.focus(), 40);
+      }
+    }
+
+    function addPlannedAllocationItem(e) {
+      if (e) e.preventDefault();
+      const mData = getOrCreateMonthData(currentYear, currentMonth);
+      const descEl = document.getElementById('new-alloc-desc');
+      const amtEl = document.getElementById('new-alloc-amount');
+      const catEl = document.getElementById('new-alloc-cat');
+      const apartarEl = document.getElementById('new-alloc-apartar');
+
+      const descripcion = (descEl?.value || '').trim();
+      const monto = parseAmountString(amtEl?.value || '');
+      if (!descripcion) {
+        showToast('Escribí para qué querés destinar esa plata');
+        return;
+      }
+      if (!(monto > 0)) {
+        showToast('Ingresá un monto mayor a $ 0');
+        return;
+      }
+
+      if (!Array.isArray(mData.plata_destinada_items)) {
+        mData.plata_destinada_items = [];
+      }
+      mData.plata_destinada_items.push({
+        id: 'dest_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+        descripcion,
+        monto_ars: monto,
+        categoria: catEl?.value || 'General',
+        apartar: apartarEl ? Boolean(apartarEl.checked) : true
+      });
+
+      isAddAllocationOpen = false;
+      persistState('add_planned_allocation', mData);
+      renderAll();
+      showToast(`🎯 Plata destinada a "${descripcion}" (${formatMoney(monto)})`);
+    }
+
+    function togglePlannedAllocationApartar(itemId) {
+      const mData = getOrCreateMonthData(currentYear, currentMonth);
+      if (!Array.isArray(mData.plata_destinada_items)) return;
+      const item = mData.plata_destinada_items.find((it) => it.id === itemId);
+      if (!item) return;
+      item.apartar = (item.apartar === false);
+      persistState('toggle_planned_allocation_apartar', mData);
+      renderAll();
+      showToast(
+        item.apartar
+          ? `🎯 "${item.descripcion}" ahora reserva plata de tu disponible`
+          : `📝 "${item.descripcion}" quedó solo como idea sin apartar`
+      );
+    }
+
+    function deletePlannedAllocationItem(itemId) {
+      const mData = getOrCreateMonthData(currentYear, currentMonth);
+      if (!Array.isArray(mData.plata_destinada_items)) return;
+      const found = mData.plata_destinada_items.find((it) => it.id === itemId);
+      mData.plata_destinada_items = mData.plata_destinada_items.filter((it) => it.id !== itemId);
+      persistState('delete_planned_allocation', mData);
+      renderAll();
+      if (found) showToast(`Destino "${found.descripcion}" liberado`);
+    }
+
+    function confirmAllocationAsExpense(itemId) {
+      const mData = getOrCreateMonthData(currentYear, currentMonth);
+      const item = (mData.plata_destinada_items || []).find((it) => it.id === itemId);
+      if (!item) return;
+
+      openQuickAddModal('efectivo', false);
+      pendingAllocationToConfirmId = item.id;
+      document.getElementById('quick-add-title').textContent = 'Confirmar gasto planeado';
+      document.getElementById('tx-desc-input').value = item.descripcion;
+      document.getElementById('tx-amount-input').value = String(item.monto_ars);
+      const catSel = document.getElementById('tx-category-select');
+      if (catSel && item.categoria) {
+        catSel.value = item.categoria;
+      }
+      onAmountInputChanged();
+      showToast('Elegí el medio de pago y tocá "Guardar gasto"');
+    }
+
+    function renderPlannedAllocationsCard(snap) {
+      const container = document.getElementById('planned-allocations-card');
+      if (!container) return;
+      const store = getUserStore();
+      const items = snap.plataDestinadaItems || [];
+
+      const catOptions = (store.categories || [])
+        .map((c) => `<option value="${c.nombre}">${c.icono || '🏷️'} ${c.nombre}</option>`)
+        .join('');
+
+      const rowsHtml = items.map((it) => {
+        const catObj = (store.categories || []).find((c) => c.nombre === it.categoria);
+        const icon = catObj ? catObj.icono : '🎯';
+        const isApartado = (it.apartar !== false);
+        const apartarBadge = isApartado
+          ? `<button type="button" onclick="togglePlannedAllocationApartar('${it.id}')" class="px-2 py-0.5 rounded-lg bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 text-[10px] font-bold hover:opacity-80 transition" title="Tocá para pasar a idea sin apartar">🎯 Reservado</button>`
+          : `<button type="button" onclick="togglePlannedAllocationApartar('${it.id}')" class="px-2 py-0.5 rounded-lg bg-zinc-200/70 dark:bg-zinc-700/60 text-zinc-600 dark:text-zinc-300 text-[10px] font-bold hover:opacity-80 transition" title="Tocá para reservar del disponible">📝 Solo idea</button>`;
+
+        return `
+          <div class="py-2.5 px-3 flex items-center justify-between gap-2 hover:bg-black/[0.02] dark:hover:bg-white/[0.02] transition">
+            <div class="flex items-center gap-2.5 min-w-0 flex-1">
+              <span class="w-8 h-8 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-300 flex items-center justify-center text-xs shrink-0">${icon}</span>
+              <div class="min-w-0">
+                <div class="font-semibold text-xs text-[#181a1f] dark:text-white truncate">${it.descripcion}</div>
+                <div class="flex items-center gap-1.5 mt-0.5">
+                  <span class="mono-num font-bold text-[11px] text-indigo-700 dark:text-indigo-300">${formatMoney(it.monto_ars)}</span>
+                  ${apartarBadge}
+                </div>
+              </div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="confirmAllocationAsExpense('${it.id}')"
+                class="px-2.5 py-1 rounded-xl bg-[#e8f3ec] dark:bg-[#192620] text-[#1f7a4c] dark:text-[#4ade80] border border-[#cde3d5] dark:border-[#263c31] text-[10px] font-bold hover:opacity-85 transition">
+                ✓ Confirmar
+              </button>
+              <button type="button" onclick="deletePlannedAllocationItem('${it.id}')"
+                class="w-6 h-6 rounded-lg flex items-center justify-center text-zinc-400 hover:text-rose-500 text-xs font-bold transition" title="Liberar plata">
+                ✕
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const addFormHtml = isAddAllocationOpen ? `
+        <form onsubmit="addPlannedAllocationItem(event)" class="p-3 bg-[#f4f5f7] dark:bg-[#22252b] border-t border-[#eceef2] dark:border-[#2a2e37] space-y-2 text-xs">
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-1.5">
+            <input id="new-alloc-desc" type="text" required placeholder="¿Para qué? (ej. Arreglo auto, Regalos...)"
+              class="sm:col-span-6 px-2.5 py-2 rounded-xl bg-white dark:bg-[#181b20] text-xs font-medium text-[#181a1f] dark:text-white focus:outline-none" />
+            <input id="new-alloc-amount" type="text" inputmode="decimal" required placeholder="Monto $"
+              class="sm:col-span-3 px-2.5 py-2 rounded-xl bg-white dark:bg-[#181b20] mono-num font-bold text-xs text-[#181a1f] dark:text-white focus:outline-none" />
+            <select id="new-alloc-cat" class="sm:col-span-3 px-2 py-2 rounded-xl bg-white dark:bg-[#181b20] text-xs text-[#181a1f] dark:text-white focus:outline-none">
+              ${catOptions}
+            </select>
+          </div>
+          <div class="flex items-center justify-between gap-2">
+            <label class="flex items-center gap-1.5 text-[11px] text-zinc-600 dark:text-zinc-300 cursor-pointer">
+              <input id="new-alloc-apartar" type="checkbox" checked class="accent-indigo-600 rounded" />
+              <span>Apartar de mi "Libre" (sin tocar "Tenés hoy")</span>
+            </label>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" onclick="toggleAddAllocationBox(false)" class="px-2.5 py-1.5 rounded-xl text-[11px] font-semibold text-zinc-500 hover:text-zinc-700">Cancelar</button>
+              <button type="submit" class="px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-[11px] transition">Guardar</button>
+            </div>
+          </div>
+        </form>
+      ` : '';
+
+      const emptyHtml = (!items.length && !isAddAllocationOpen)
+        ? `<div class="px-3.5 py-2.5 text-[11px] text-zinc-400">Separá plata para planes que todavía no confirmaste (sin descontarlos de tu cuenta).</div>`
+        : '';
+
+      container.innerHTML = `
+        <div class="classic-card rounded-[20px] overflow-hidden">
+          <div class="p-3.5 border-b border-[#eceef2] dark:border-[#2a2e37] flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="font-bold text-xs sm:text-sm text-[#181a1f] dark:text-white flex items-center gap-1.5">
+                <span>🎯 Plata destinada (sin confirmar)</span>
+              </div>
+              <div class="text-[11px] text-zinc-400">
+                ${
+                  snap.totalPlataDestinada > 0
+                    ? `Reservado: <strong class="mono-num text-indigo-700 dark:text-indigo-300">${formatMoney(snap.totalPlataDestinada)}</strong> · Libre desp.: <strong class="mono-num ${snap.plataLibrePostDestinos >= 0 ? 'text-[#1f7a4c] dark:text-[#4ade80]' : 'text-rose-500'}">${formatMoney(snap.plataLibrePostDestinos)}</strong>`
+                    : (snap.totalPlataDestinadaBorrador > 0
+                        ? `Ideas anotadas sin apartar: ${formatMoney(snap.totalPlataDestinadaBorrador)}`
+                        : 'Planificá gastos posibles sin confirmarlos todavía')
+                }
+              </div>
+            </div>
+            <button type="button" onclick="toggleAddAllocationBox()"
+              class="px-3 py-1.5 rounded-xl bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 text-[11px] font-bold hover:opacity-85 shrink-0 transition">
+              ${isAddAllocationOpen ? 'Cerrar' : '+ Destinar'}
+            </button>
+          </div>
+          ${rowsHtml ? `<div class="divide-y divide-[#eceef2] dark:divide-[#2a2e37]">${rowsHtml}</div>` : emptyHtml}
+          ${addFormHtml}
+        </div>
+      `;
     }
 
     function renderResumenTab(snap) {
@@ -3339,6 +2932,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           </div>
         </div>
       `;
+
+      renderPlannedAllocationsCard(snap);
 
       const listContainer = document.getElementById('resumen-tx-list');
       const combined = [];
@@ -4365,6 +3960,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
 
     function openQuickAddModal(defaultMedio, enableCuota) {
+      pendingAllocationToConfirmId = null;
       renderCategorySelectOptions();
       document.getElementById('tx-edit-id').value = '';
       document.getElementById('tx-edit-cuota-group-id').value = '';
@@ -4483,6 +4079,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
 
     function closeQuickAddModal() {
+      pendingAllocationToConfirmId = null;
       document.getElementById('modal-quick-add').classList.add('hidden');
     }
 
@@ -4681,6 +4278,15 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       }
     }
 
+    function consumePendingAllocationIfAny() {
+      if (!pendingAllocationToConfirmId) return;
+      const mData = getOrCreateMonthData(currentYear, currentMonth);
+      if (Array.isArray(mData.plata_destinada_items)) {
+        mData.plata_destinada_items = mData.plata_destinada_items.filter((it) => it.id !== pendingAllocationToConfirmId);
+      }
+      pendingAllocationToConfirmId = null;
+    }
+
     function saveTransactionForm(e) {
       e.preventDefault();
       const store = getUserStore();
@@ -4771,6 +4377,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           es_previsto_pendiente: isPlannedPending
         };
         store.installmentPlans.push(newPlan);
+        consumePendingAllocationIfAny();
         persistState('insert_installment_plan', newPlan);
         closeQuickAddModal();
         renderAll();
@@ -4838,6 +4445,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           devolucion_cobrada_mes: devolucionCobrada ? currentMonth : null
         };
         store.spotTransactions.unshift(newTx);
+        consumePendingAllocationIfAny();
         persistState('insert_transaction', newTx);
         if (devolucionCobrada && devolucionEsperada > 0) {
           showToast(`Guardado · Devolución de ${formatMoney(devolucionEsperada)} sumada a ingresos`);
@@ -5630,9 +5238,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
     // Configuración embebida sin ningún email privado por defecto
     const EMBEDDED_SB_DEFAULTS = {
-      url: "",
-      key: "",
-      email: ""
+      url: '',
+      key: '',
+      email: ''
     };
     const DEFAULT_GH_REPO = 'PimpoTec/Gastando';
     const DEFAULT_GH_BRANCH = 'main';
@@ -6728,7 +6336,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
     const SQL_MIGRATION_TEXT = "-- ============================================================================\n-- MIGRACI\u00d3N COMPLETA SUPABASE \u2014 MANGOAR (MIS GASTOS PERSONALES MENSUALES)\n-- Motor: PostgreSQL + Row Level Security (RLS) estricto por user_id\n-- ============================================================================\n\ncreate extension if not exists \"pgcrypto\";\n\n-- 0. TABLA DE GUARDADO DIRECTO POR EMAIL (USO PERSONAL SIN MAGIC LINK NI LOGIN)\ncreate table if not exists public.user_states (\n  email text primary key,\n  sueldo_base numeric(14,2) not null default 2700000.00,\n  app_state_json jsonb not null,\n  updated_at timestamptz not null default now()\n);\n\nalter table public.user_states enable row level security;\ndrop policy if exists \"user_states_all_by_email\" on public.user_states;\ncreate policy \"user_states_all_by_email\" on public.user_states\n  for all using (true) with check (true);\n\n-- 1. PERFILES / CONFIGURACI\u00d3N DEL USUARIO (profiles)\ncreate table if not exists public.profiles (\n  user_id uuid primary key references auth.users(id) on delete cascade,\n  email text,\n  sueldo_base numeric(14,2) not null default 2700000.00,\n  divisor_horas integer not null default 200,\n  recargo_hs_extra numeric(5,2) not null default 1.50,\n  cotizacion_usd_default numeric(12,2) not null default 1540.00,\n  tema_oscuro boolean not null default false,\n  app_state_json jsonb,\n  created_at timestamptz not null default now(),\n  updated_at timestamptz not null default now()\n);\n\n-- 2. MESES (months) \u2014 Ingresos y fechas de cierre/vencimiento de tarjetas por mes\ncreate table if not exists public.months (\n  id uuid primary key default gen_random_uuid(),\n  user_id uuid not null references auth.users(id) on delete cascade,\n  anio integer not null check (anio >= 2020 and anio <= 2100),\n  mes integer not null check (mes >= 1 and mes <= 12),\n  balance_inicial numeric(14,2) not null default 0.00,\n  sueldo_mes numeric(14,2) not null default 2700000.00,\n  horas_extras_real numeric(6,2) not null default 0.00,\n  reintegro_real numeric(14,2) not null default 0.00,\n  ingreso_extra_real numeric(14,2) not null default 0.00,\n  cotizacion_usd numeric(12,2) not null default 1540.00,\n  cierre_visa date,\n  vencimiento_visa date,\n  cierre_master date,\n  vencimiento_master date,\n  notas text,\n  created_at timestamptz not null default now(),\n  updated_at timestamptz not null default now(),\n  unique (user_id, anio, mes)\n);\n\n-- 3. MEDIOS DE PAGO (payment_methods)\ncreate table if not exists public.payment_methods (\n  id uuid primary key default gen_random_uuid(),\n  user_id uuid not null references auth.users(id) on delete cascade,\n  codigo text not null,\n  nombre text not null,\n  es_tarjeta boolean not null default true,\n  color text not null default '#ee8434',\n  orden integer not null default 1,\n  activo boolean not null default true,\n  created_at timestamptz not null default now()\n);\n\n-- 4. CATEGOR\u00cdAS (categories)\ncreate table if not exists public.categories (\n  id uuid primary key default gen_random_uuid(),\n  user_id uuid not null references auth.users(id) on delete cascade,\n  nombre text not null,\n  color text not null default '#ee8434',\n  icono text not null default '\ud83d\udce6',\n  presupuesto_mensual numeric(14,2),\n  created_at timestamptz not null default now()\n);\n\n-- 5. PLANTILLAS DE GASTOS FIJOS RECURRENTES (recurring)\ncreate table if not exists public.recurring (\n  id uuid primary key default gen_random_uuid(),\n  user_id uuid not null references auth.users(id) on delete cascade,\n  descripcion text not null,\n  monto_ars numeric(14,2) not null default 0.00,\n  monto_usd numeric(12,2),\n  payment_method_id uuid references public.payment_methods(id) on delete set null,\n  category_id uuid references public.categories(id) on delete set null,\n  ubicacion text not null default 'fijos' check (ubicacion in ('fijos', 'tarjeta_visa', 'tarjeta_master')),\n  desde_anio integer not null default 2026,\n  desde_mes integer not null default 1,\n  hasta_anio integer,\n  hasta_mes integer,\n  activo boolean not null default true,\n  client_sync_id text unique,\n  created_at timestamptz not null default now()\n);\n\n-- 6. DEUDAS EXTERNAS Y PR\u00c9STAMOS (debts)\ncreate table if not exists public.debts (\n  id uuid primary key default gen_random_uuid(),\n  user_id uuid not null references auth.users(id) on delete cascade,\n  nombre text not null,\n  saldo_total numeric(14,2) not null default 0.00,\n  cuota_mensual numeric(14,2) not null default 0.00,\n  tipo text not null check (tipo in ('externa', 'prestamo')),\n  activo boolean not null default true,\n  client_sync_id text unique,\n  created_at timestamptz not null default now()\n);\n\n-- 7. MOVIMIENTOS Y CONSUMOS (transactions)\ncreate table if not exists public.transactions (\n  id uuid primary key default gen_random_uuid(),\n  user_id uuid not null references auth.users(id) on delete cascade,\n  month_id uuid references public.months(id) on delete cascade,\n  anio integer not null,\n  mes integer not null,\n  fecha date not null default current_date,\n  descripcion text not null,\n  monto_ars numeric(14,2) not null default 0.00,\n  monto_usd numeric(12,2),\n  cotizacion numeric(12,2),\n  payment_method_id uuid references public.payment_methods(id) on delete set null,\n  medio_codigo text not null default 'visa',\n  category_id uuid references public.categories(id) on delete set null,\n  categoria_nombre text not null default 'General',\n  tipo text not null default 'consumo' check (tipo in ('consumo', 'fijo', 'deuda')),\n  cuota_actual integer,\n  cuota_total integer,\n  grupo_cuota_id uuid,\n  recurrente_id uuid references public.recurring(id) on delete set null,\n  client_sync_id text unique,\n  created_at timestamptz not null default now(),\n  updated_at timestamptz not null default now()\n);\n\ncreate index if not exists idx_months_user_ym on public.months(user_id, anio, mes);\ncreate index if not exists idx_tx_user_ym on public.transactions(user_id, anio, mes);\ncreate index if not exists idx_tx_grupo_cuota on public.transactions(grupo_cuota_id);\ncreate index if not exists idx_recurring_user on public.recurring(user_id, activo);\ncreate index if not exists idx_debts_user on public.debts(user_id, activo);\n\nalter table public.profiles enable row level security;\nalter table public.months enable row level security;\nalter table public.payment_methods enable row level security;\nalter table public.categories enable row level security;\nalter table public.recurring enable row level security;\nalter table public.debts enable row level security;\nalter table public.transactions enable row level security;\n\ncreate policy \"profiles_select_own\" on public.profiles for select using (auth.uid() = user_id);\ncreate policy \"profiles_insert_own\" on public.profiles for insert with check (auth.uid() = user_id);\ncreate policy \"profiles_update_own\" on public.profiles for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"profiles_delete_own\" on public.profiles for delete using (auth.uid() = user_id);\n\ncreate policy \"months_select_own\" on public.months for select using (auth.uid() = user_id);\ncreate policy \"months_insert_own\" on public.months for insert with check (auth.uid() = user_id);\ncreate policy \"months_update_own\" on public.months for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"months_delete_own\" on public.months for delete using (auth.uid() = user_id);\n\ncreate policy \"payment_methods_select_own\" on public.payment_methods for select using (auth.uid() = user_id);\ncreate policy \"payment_methods_insert_own\" on public.payment_methods for insert with check (auth.uid() = user_id);\ncreate policy \"payment_methods_update_own\" on public.payment_methods for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"payment_methods_delete_own\" on public.payment_methods for delete using (auth.uid() = user_id);\n\ncreate policy \"categories_select_own\" on public.categories for select using (auth.uid() = user_id);\ncreate policy \"categories_insert_own\" on public.categories for insert with check (auth.uid() = user_id);\ncreate policy \"categories_update_own\" on public.categories for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"categories_delete_own\" on public.categories for delete using (auth.uid() = user_id);\n\ncreate policy \"recurring_select_own\" on public.recurring for select using (auth.uid() = user_id);\ncreate policy \"recurring_insert_own\" on public.recurring for insert with check (auth.uid() = user_id);\ncreate policy \"recurring_update_own\" on public.recurring for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"recurring_delete_own\" on public.recurring for delete using (auth.uid() = user_id);\n\ncreate policy \"debts_select_own\" on public.debts for select using (auth.uid() = user_id);\ncreate policy \"debts_insert_own\" on public.debts for insert with check (auth.uid() = user_id);\ncreate policy \"debts_update_own\" on public.debts for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"debts_delete_own\" on public.debts for delete using (auth.uid() = user_id);\n\ncreate policy \"transactions_select_own\" on public.transactions for select using (auth.uid() = user_id);\ncreate policy \"transactions_insert_own\" on public.transactions for insert with check (auth.uid() = user_id);\ncreate policy \"transactions_update_own\" on public.transactions for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"transactions_delete_own\" on public.transactions for delete using (auth.uid() = user_id);\n";
     const MANIFEST_JSON_TEXT = "{\n  \"id\": \"./\",\n  \"name\": \"MangoAR \u2014 Mis Gastos Mensuales\",\n  \"short_name\": \"MangoAR\",\n  \"description\": \"Control de gastos personales mensuales en ARS y USD con ciclos de tarjeta, cuotas y gastos fijos.\",\n  \"start_url\": \"./\",\n  \"scope\": \"./\",\n  \"display\": \"standalone\",\n  \"orientation\": \"portrait\",\n  \"background_color\": \"#141619\",\n  \"theme_color\": \"#141619\",\n  \"lang\": \"es-AR\",\n  \"icons\": [\n    {\n      \"src\": \"icon-192.png\",\n      \"sizes\": \"192x192\",\n      \"type\": \"image/png\",\n      \"purpose\": \"any\"\n    },\n    {\n      \"src\": \"icon-192.png\",\n      \"sizes\": \"192x192\",\n      \"type\": \"image/png\",\n      \"purpose\": \"maskable\"\n    },\n    {\n      \"src\": \"icon-512.png\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/png\",\n      \"purpose\": \"any\"\n    },\n    {\n      \"src\": \"icon-512.png\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/png\",\n      \"purpose\": \"maskable\"\n    },\n    {\n      \"src\": \"icon-192.svg\",\n      \"sizes\": \"192x192\",\n      \"type\": \"image/svg+xml\",\n      \"purpose\": \"any\"\n    },\n    {\n      \"src\": \"icon-512.svg\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/svg+xml\",\n      \"purpose\": \"any\"\n    }\n  ]\n}\n";
-    const SW_JS_TEXT = "const CACHE_NAME = 'mangoar-pwa-v13';\nconst ASSETS = [\n  './',\n  './index.html',\n  './manifest.json',\n  './icon-192.png',\n  './icon-512.png',\n  './icon-192.svg',\n  './icon-512.svg'\n];\n\nself.addEventListener('install', (event) => {\n  event.waitUntil(\n    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting())\n  );\n});\n\nself.addEventListener('activate', (event) => {\n  event.waitUntil(\n    caches.keys().then((keys) =>\n      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))\n    ).then(() => self.clients.claim())\n  );\n});\n\nself.addEventListener('fetch', (event) => {\n  if (event.request.method !== 'GET') return;\n  // Nunca interceptar ni cachear llamadas a GitHub API o Supabase\n  if (!event.request.url.startsWith(self.location.origin)) return;\n  event.respondWith(\n    fetch(event.request)\n      .then((networkRes) => {\n        if (networkRes && networkRes.status === 200) {\n          const copy = networkRes.clone();\n          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));\n        }\n        return networkRes;\n      })\n      .catch(() => caches.match(event.request))\n  );\n});\n";
+    const SW_JS_TEXT = "const CACHE_NAME = 'mangoar-pwa-v14';\nconst ASSETS = [\n  './',\n  './index.html',\n  './manifest.json',\n  './icon-192.png',\n  './icon-512.png',\n  './icon-192.svg',\n  './icon-512.svg'\n];\n\nself.addEventListener('install', (event) => {\n  event.waitUntil(\n    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting())\n  );\n});\n\nself.addEventListener('activate', (event) => {\n  event.waitUntil(\n    caches.keys().then((keys) =>\n      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))\n    ).then(() => self.clients.claim())\n  );\n});\n\nself.addEventListener('fetch', (event) => {\n  if (event.request.method !== 'GET') return;\n  // Nunca interceptar ni cachear llamadas a GitHub API o Supabase\n  if (!event.request.url.startsWith(self.location.origin)) return;\n  event.respondWith(\n    fetch(event.request)\n      .then((networkRes) => {\n        if (networkRes && networkRes.status === 200) {\n          const copy = networkRes.clone();\n          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));\n        }\n        return networkRes;\n      })\n      .catch(() => caches.match(event.request))\n  );\n});\n";
     const VERCEL_JSON_TEXT = "{\n  \"version\": 2,\n  \"cleanUrls\": true,\n  \"headers\": [\n    {\n      \"source\": \"/sw.js\",\n      \"headers\": [\n        { \"key\": \"Cache-Control\", \"value\": \"public, max-age=0, must-revalidate\" },\n        { \"key\": \"Service-Worker-Allowed\", \"value\": \"/\" }\n      ]\n    },\n    {\n      \"source\": \"/manifest.json\",\n      \"headers\": [\n        { \"key\": \"Content-Type\", \"value\": \"application/manifest+json\" }\n      ]\n    }\n  ]\n}\n";
     const ICON_SVG_TEXT = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\" width=\"512\" height=\"512\">\n  <rect width=\"512\" height=\"512\" rx=\"112\" fill=\"#141619\"/>\n  <rect x=\"72\" y=\"136\" width=\"368\" height=\"240\" rx=\"48\" fill=\"none\" stroke=\"#EE8434\" stroke-width=\"36\"/>\n  <path d=\"M160 288l64-64 56 48 72-80\" fill=\"none\" stroke=\"#EE8434\" stroke-width=\"36\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n";
     const ICON_192_PNG_B64 = "iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEP0lEQVR42u3dTUokQRRF4czAJYggzl2ei3F5zkUQ96Cjhqah1ar8iXhxvzPsgVVknhMvorNK12Uwbu/uPxdMy8f72zrS+1nJjuQoVtIjOYaV+EgOYSU+kkNYiY/kEFbiIzmERn5UYm/HVuIjeRo08iN5GjTyIzmCRn4kR9DIj+QIGvmRHEEjP5IjaORHcgSN/EiOoJEfyRE0lwnJNKs/kqdAIz+SI7AFgi2Q1R+pU8AEgAlg9UfqFDABYAJY/ZE6BUwAmABWf6ROARMAJgAQHYDtD1K3QSYATABAAIAAgCxWB2CYAIAAAAEAAgAEAAgAEAAgAEAAgAAAAQACAAQACACoyU2lN/vy9OCOFeHx+bXE+yzxfQDiCyEyAOILITIA4gsh9hBM/rkZ7f42FwfJ97m5KEi+383FQPJ99yAM0TSrAJLvvwkAE8Dqj1QPTABE0+1J8Jbqq3zQymo+/n0tNwHI7/7EBkB+98kZANMcQAWAIeRPjkAAVv7oCARA/ugIBED+6AgEQP7oCARA/ugIBED+6AgEQP7oCG4ocoxoIzwN3UPe2Z++C+Agyf7+9x4Skd8WaJptCPkFUF7ssyIgvwCGFe3l6eHQEMgvgBKr7Kj/s5L4cXMBdJJ37wi2/rzU71oIoLC05BdAWfn3OheQXwBl5d/jUE1+AZSX/5rXIr8AppL/ktckvwCmlP835wLyC2Bq+b97H+QXQIz8/74fv0dVACXkP2KV9REHAZSSfzTZyC+A01fYUaQjvwC6bS8en1+7Ckh+AQyxt+4hIvkFMNTB8kwhyS+AoeQ/U0zyC2BI+c84F5BfAEPLf6Ss5BdAGflHj0kA5D9Nsq0/l/wCKCv/1nMB+QVQXv5rX4v8Aphye/Hd54n+TAry78f0vxv08fn1qkkwwkcYiG4CdJkExBNAbATkF0BsBOQXQGwE5BdAbATkF0BsBOQXwJIeAQQACAAQACAAQACAAAABAAIABAAIABAAIABAAIAAAAEcjD8U5z7FTwARuD97st7e3X+6WOhNry8nOQPAGSCtelj9TQBghABMAat/dABAfACmgNU/fgKIgPzxWyARkD/+DCAC8p9J1yfBP+FJMfGjAxAC8QUgBOILAAg5BAMCAAQACAAQACAAQACAAAABAAIABAAIABAAcHEAH+9vq8uARD7e31YTALZAgAAAAQCBATgII/EAbALABHAJIADbIARuf0wAmAD/KwOYffU3AWAC/FQIMOvqbwLABPhtKcBsq78JABPg0mKAWVb/HyeACDCz/LZAsAXaWhBQdfX/9QQQAWaU/6ItkAgwm/wXnwFEgJnkv+oQLALMIv9VAYgAs8h/dQAiwAzybwpABKgu/+YARIDK8i/Lsuwqr786jyri7zYBTANUlX/3CWAaoIr4hwcgBFTYVZy2ZRECRtxOn75nFwJGOkd2PbSKAT2kHyYAUZC9N1+K/RMSFYBKMAAAAABJRU5ErkJggg==";
@@ -6975,5 +6583,5 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       });
     });
   </script>
-
-</body></html>
+</body>
+</html>
