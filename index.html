@@ -503,7 +503,94 @@
       </section>
 
       <!-- ====================================================================== -->
-      <!-- PESTAÑA 4: PERFIL (INGRESOS ESTILO PANTALLA 8 + CATEGORÍAS + CUENTA)   -->
+      <!-- PESTAÑA 4: AHORROS (FONDO PERMANENTE EN ARS Y USD, INDEPENDIENTE DEL MES) -->
+      <!-- ====================================================================== -->
+      <section id="tab-ahorros" class="hidden space-y-3.5">
+        <!-- Tarjeta Resumen Total Ahorros -->
+        <div class="rounded-[22px] p-4 sm:p-5 border bg-[#e8f3ec] border-[#cde3d5] text-[#141619] dark:bg-[#192620] dark:border-[#263c31] dark:text-white shadow-sm">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-[#2f523f] dark:text-[#86efac]">
+              🐷 TOTAL AHORROS ACUMULADOS
+            </span>
+            <span id="savings-blue-badge" class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-black/5 dark:bg-white/10 text-[#1f3a2c] dark:text-zinc-200 mono-num">
+              Blue $ 1.540
+            </span>
+          </div>
+
+          <div id="savings-total-ars-equivalent" class="mono-num text-3xl sm:text-[34px] font-extrabold tracking-tight text-[#141619] dark:text-white mt-1.5 leading-none">
+            $ 0,00
+          </div>
+          <div class="text-[11px] text-[#3b5747] dark:text-zinc-300 mt-1">
+            Fondo permanente (no se borra ni se reinicia al cambiar de mes)
+          </div>
+
+          <div class="mt-3 pt-2.5 border-t border-black/10 dark:border-white/10 grid grid-cols-2 gap-2 text-xs">
+            <div class="p-2 rounded-xl bg-black/[0.04] dark:bg-white/[0.05]">
+              <span class="text-[10px] text-[#3b5747] dark:text-zinc-300 block">En Pesos (ARS)</span>
+              <strong id="savings-subtotal-ars" class="mono-num text-sm font-extrabold text-[#141619] dark:text-white">$ 0</strong>
+            </div>
+            <div class="p-2 rounded-xl bg-black/[0.04] dark:bg-white/[0.05]">
+              <span class="text-[10px] text-[#3b5747] dark:text-zinc-300 block">En Dólares (USD)</span>
+              <strong id="savings-subtotal-usd" class="mono-num text-sm font-extrabold text-[#1f7a4c] dark:text-[#4ade80]">u$s 0</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lista de Alcancías / Fondos de Ahorro -->
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between px-0.5">
+            <div>
+              <h3 class="text-sm font-bold text-[#181a1f] dark:text-white">Mis alcancías y fondos</h3>
+              <p class="text-[11px] text-zinc-400">Separado de tus gastos y plata destinada mensual</p>
+            </div>
+            <button type="button" onclick="toggleNewSavingForm()"
+              class="px-3 py-1.5 rounded-xl bg-[#ee8434] hover:bg-[#db6c1e] text-white text-xs font-bold transition">
+              + Nuevo ahorro
+            </button>
+          </div>
+
+          <!-- Formulario inline para crear o editar alcancía -->
+          <div id="saving-form-box" class="hidden classic-card rounded-[20px] p-3.5 space-y-2.5 text-xs">
+            <form onsubmit="saveSavingItemForm(event)" class="space-y-2.5">
+              <input type="hidden" id="sav-edit-id" value="" />
+              <div class="grid grid-cols-12 gap-2">
+                <input id="sav-icon-input" type="text" maxlength="4" value="🐷" placeholder="🐷"
+                  class="col-span-2 text-center py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] text-sm" />
+                <input id="sav-name-input" type="text" required placeholder="Nombre (ej. Emergencia, Dólares, Auto...)"
+                  class="col-span-10 px-3 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] font-semibold text-xs text-[#181a1f] dark:text-white focus:outline-none" />
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                <div>
+                  <label for="sav-currency-select" class="block text-[10px] text-zinc-400 mb-1">Moneda</label>
+                  <select id="sav-currency-select" class="w-full px-2.5 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] font-bold text-xs">
+                    <option value="ARS">ARS ($)</option>
+                    <option value="USD">USD (u$s)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="sav-amount-input" class="block text-[10px] text-zinc-400 mb-1">Saldo actual</label>
+                  <input id="sav-amount-input" type="number" step="any" min="0" required placeholder="0"
+                    class="w-full px-2.5 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold text-xs" />
+                </div>
+                <div>
+                  <label for="sav-goal-input" class="block text-[10px] text-zinc-400 mb-1">Meta (opc.)</label>
+                  <input id="sav-goal-input" type="number" step="any" min="0" placeholder="Opcional"
+                    class="w-full px-2.5 py-2 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold text-xs" />
+                </div>
+              </div>
+              <div class="flex items-center justify-end gap-2 pt-0.5">
+                <button type="button" onclick="toggleNewSavingForm(false)" class="px-3 py-1.5 rounded-xl text-zinc-500 font-semibold">Cancelar</button>
+                <button type="submit" class="px-4 py-1.5 rounded-xl bg-[#ee8434] text-white font-bold">Guardar fondo</button>
+              </div>
+            </form>
+          </div>
+
+          <div id="savings-items-list" class="space-y-2.5"></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================== -->
+      <!-- PESTAÑA 5: PERFIL (INGRESOS ESTILO PANTALLA 8 + CATEGORÍAS + CUENTA)   -->
       <!-- ====================================================================== -->
       <section id="tab-perfil" class="hidden space-y-4">
 
@@ -810,7 +897,7 @@
 
     <!-- ==================== NAVEGACIÓN INFERIOR CLÁSICA ==================== -->
     <nav class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-white/95 dark:bg-[#181b20]/95 backdrop-blur-md border-t border-[#e6e8ec] dark:border-[#2a2e37] px-2 py-1.5">
-      <div class="grid grid-cols-4 gap-1">
+      <div class="grid grid-cols-5 gap-1">
         <button type="button" id="nav-resumen" onclick="switchTab('resumen')"
           class="flex flex-col items-center justify-center py-1 rounded-xl text-[#ee8434] font-semibold transition">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -835,7 +922,16 @@
             <line x1="7" y1="9" x2="17" y2="9"></line>
             <line x1="7" y1="13" x2="13" y2="13"></line>
           </svg>
-          <span class="text-[10px] mt-0.5">Fijos y Deudas</span>
+          <span class="text-[10px] mt-0.5 truncate">Fijos</span>
+        </button>
+
+        <button type="button" id="nav-ahorros" onclick="switchTab('ahorros')"
+          class="flex flex-col items-center justify-center py-1 rounded-xl text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-200 font-medium transition">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path>
+            <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path>
+          </svg>
+          <span class="text-[10px] mt-0.5">Ahorros</span>
         </button>
 
         <button type="button" id="nav-perfil" onclick="switchTab('perfil')"
@@ -1537,6 +1633,7 @@
           cotizacion_usd_default: 1540
         },
         categories: JSON.parse(JSON.stringify(DEFAULT_CATEGORIES)),
+        savings: [],
         closedCycles: [],
         months: monthsObj,
         recurring: [],
@@ -1573,6 +1670,9 @@
       }
       if (!Array.isArray(s.closedCycles)) {
         s.closedCycles = [];
+      }
+      if (!Array.isArray(s.savings)) {
+        s.savings = [];
       }
       return s;
     }
@@ -2661,6 +2761,7 @@
       renderResumenTab(snap);
       renderTarjetasTab(snap);
       renderFijosTab(snap);
+      renderAhorrosTab(snap);
       renderPerfilTab(snap);
     }
 
@@ -3413,6 +3514,235 @@
         `Pagado: ${formatMoney(pagadasDeudas)} · Pendiente: ${formatMoney(pendientesDeudas)}`;
     }
 
+    function toggleNewSavingForm(forceOpen) {
+      const box = document.getElementById('saving-form-box');
+      if (!box) return;
+      const shouldOpen = (forceOpen !== undefined) ? Boolean(forceOpen) : box.classList.contains('hidden');
+      if (shouldOpen) {
+        if (forceOpen === undefined) {
+          document.getElementById('sav-edit-id').value = '';
+          document.getElementById('sav-icon-input').value = '🐷';
+          document.getElementById('sav-name-input').value = '';
+          document.getElementById('sav-currency-select').value = 'ARS';
+          document.getElementById('sav-amount-input').value = '';
+          document.getElementById('sav-goal-input').value = '';
+        }
+        box.classList.remove('hidden');
+        setTimeout(() => document.getElementById('sav-name-input')?.focus(), 40);
+      } else {
+        box.classList.add('hidden');
+      }
+    }
+
+    function openEditSavingItem(savId) {
+      const store = getUserStore();
+      const item = (store.savings || []).find((s) => s.id === savId);
+      if (!item) return;
+      document.getElementById('sav-edit-id').value = item.id;
+      document.getElementById('sav-icon-input').value = item.icono || '🐷';
+      document.getElementById('sav-name-input').value = item.nombre || '';
+      document.getElementById('sav-currency-select').value = item.moneda || 'ARS';
+      document.getElementById('sav-amount-input').value = String(item.monto || 0);
+      document.getElementById('sav-goal-input').value = item.meta ? String(item.meta) : '';
+      toggleNewSavingForm(true);
+    }
+
+    function saveSavingItemForm(e) {
+      e.preventDefault();
+      const store = getUserStore();
+      if (!Array.isArray(store.savings)) store.savings = [];
+      const editId = document.getElementById('sav-edit-id').value;
+      const icono = document.getElementById('sav-icon-input').value.trim() || '🐷';
+      const nombre = document.getElementById('sav-name-input').value.trim();
+      const moneda = document.getElementById('sav-currency-select').value === 'USD' ? 'USD' : 'ARS';
+      const monto = Math.max(0, Number(document.getElementById('sav-amount-input').value) || 0);
+      const metaRaw = Number(document.getElementById('sav-goal-input').value) || 0;
+      const meta = metaRaw > 0 ? metaRaw : null;
+
+      if (!nombre) return;
+
+      if (editId) {
+        const idx = store.savings.findIndex((s) => s.id === editId);
+        if (idx !== -1) {
+          store.savings[idx] = { ...store.savings[idx], icono, nombre, moneda, monto, meta };
+        }
+      } else {
+        store.savings.push({
+          id: 'sav_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+          icono,
+          nombre,
+          moneda,
+          monto,
+          meta
+        });
+      }
+
+      toggleNewSavingForm(false);
+      persistState('save_saving_item', store.savings);
+      renderAll();
+      showToast(editId ? `Fondo "${nombre}" actualizado` : `🐷 Ahorro "${nombre}" creado`);
+    }
+
+    function adjustSavingAmount(savId, sign) {
+      const store = getUserStore();
+      const item = (store.savings || []).find((s) => s.id === savId);
+      if (!item) return;
+      const inp = document.getElementById(`sav-delta-input-${savId}`);
+      const delta = Math.abs(Number(inp?.value) || 0);
+      if (!(delta > 0)) {
+        showToast('Escribí el monto a sumar o retirar');
+        inp?.focus();
+        return;
+      }
+      if (sign < 0) {
+        item.monto = Math.max(0, (Number(item.monto) || 0) - delta);
+      } else {
+        item.monto = (Number(item.monto) || 0) + delta;
+      }
+
+      const deductChk = document.getElementById(`sav-deduct-month-${savId}`);
+      if (sign > 0 && deductChk && deductChk.checked) {
+        const blueRate = getLiveBlueRateFallback();
+        const montoArs = item.moneda === 'USD' ? Math.round(delta * blueRate) : Math.round(delta);
+        store.spotTransactions.unshift({
+          id: 'tx_sav_' + Date.now(),
+          anio: currentYear,
+          mes: currentMonth,
+          fecha: getTodayDdMmYyyy(),
+          descripcion: `Aporte a ahorro: ${item.nombre}`,
+          monto_ars: montoArs,
+          monto_usd: item.moneda === 'USD' ? delta : null,
+          cotizacion: item.moneda === 'USD' ? blueRate : null,
+          cotizacion_fija_dia: item.moneda === 'USD',
+          medio_codigo: 'efectivo',
+          categoria: 'General',
+          es_previsto_pendiente: false
+        });
+      }
+
+      if (inp) inp.value = '';
+      persistState('adjust_saving_amount', { id: savId, monto: item.monto });
+      renderAll();
+      showToast(
+        sign > 0
+          ? `✓ Sumado a "${item.nombre}"`
+          : `Retirado de "${item.nombre}"`
+      );
+    }
+
+    function deleteSavingItem(savId) {
+      const store = getUserStore();
+      store.savings = (store.savings || []).filter((s) => s.id !== savId);
+      persistState('delete_saving_item', { id: savId });
+      renderAll();
+      showToast('Fondo de ahorro eliminado');
+    }
+
+    function renderAhorrosTab(snap) {
+      const store = getUserStore();
+      const listEl = document.getElementById('savings-items-list');
+      if (!listEl) return;
+
+      const blueRate = Number(snap.mData?.cotizacion_usd) || getLiveBlueRateFallback();
+      const blueBadge = document.getElementById('savings-blue-badge');
+      if (blueBadge) blueBadge.textContent = `Blue $ ${fmtIntARS.format(blueRate)}`;
+
+      const items = store.savings || [];
+      let totalArsOnly = 0;
+      let totalUsdOnly = 0;
+
+      items.forEach((it) => {
+        const amt = Number(it.monto) || 0;
+        if (it.moneda === 'USD') totalUsdOnly += amt;
+        else totalArsOnly += amt;
+      });
+
+      const consolidatedArs = totalArsOnly + Math.round(totalUsdOnly * blueRate);
+      const totEl = document.getElementById('savings-total-ars-equivalent');
+      const subArsEl = document.getElementById('savings-subtotal-ars');
+      const subUsdEl = document.getElementById('savings-subtotal-usd');
+      if (totEl) totEl.textContent = formatMoney(consolidatedArs, false);
+      if (subArsEl) subArsEl.textContent = formatMoney(totalArsOnly, false);
+      if (subUsdEl) subUsdEl.textContent = `u$s ${new Intl.NumberFormat('es-AR', { maximumFractionDigits: 2 }).format(totalUsdOnly)}`;
+
+      if (items.length === 0) {
+        listEl.innerHTML = `
+          <div class="classic-card rounded-[20px] p-6 text-center text-xs text-zinc-400">
+            Todavía no cargaste ningún fondo de ahorro. Tocá <strong>+ Nuevo ahorro</strong> para llevar tus ahorros en pesos o dólares separados del mes.
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = items.map((it) => {
+        const isUsd = it.moneda === 'USD';
+        const amt = Number(it.monto) || 0;
+        const amtFormatted = isUsd
+          ? `u$s ${new Intl.NumberFormat('es-AR', { maximumFractionDigits: 2 }).format(amt)}`
+          : formatMoney(amt, false);
+        const equivText = isUsd ? `≈ ${formatMoney(Math.round(amt * blueRate), false)}` : 'Pesos argentinos';
+
+        let goalHtml = '';
+        if (it.meta && Number(it.meta) > 0) {
+          const pct = Math.min(100, Math.round((amt / Number(it.meta)) * 100));
+          const metaFormatted = isUsd
+            ? `u$s ${new Intl.NumberFormat('es-AR', { maximumFractionDigits: 2 }).format(it.meta)}`
+            : formatMoney(it.meta, false);
+          goalHtml = `
+            <div class="space-y-1 pt-1">
+              <div class="flex items-center justify-between text-[10px] text-zinc-400">
+                <span>Meta: ${metaFormatted}</span>
+                <span class="font-bold text-[#1f7a4c] dark:text-[#4ade80]">${pct}%</span>
+              </div>
+              <div class="w-full h-1.5 bg-[#e9ecef] dark:bg-[#252830] rounded-full overflow-hidden">
+                <div class="h-full bg-[#1f7a4c] dark:bg-[#4ade80] rounded-full transition-all" style="width: ${pct}%"></div>
+              </div>
+            </div>
+          `;
+        }
+
+        return `
+          <div class="classic-card rounded-[20px] p-3.5 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <span class="w-9 h-9 rounded-xl bg-[#e8f3ec] dark:bg-[#192620] flex items-center justify-center text-base shrink-0">${it.icono || '🐷'}</span>
+                <div class="min-w-0">
+                  <div class="font-bold text-xs sm:text-sm text-[#181a1f] dark:text-white truncate">${it.nombre}</div>
+                  <div class="text-[10px] text-zinc-400">${equivText}</div>
+                </div>
+              </div>
+              <div class="text-right shrink-0 flex items-center gap-2">
+                <span class="mono-num font-extrabold text-sm sm:text-base text-[#181a1f] dark:text-white">${amtFormatted}</span>
+                <button type="button" onclick="openEditSavingItem('${it.id}')" class="text-xs text-zinc-400 hover:text-[#ee8434] px-1" title="Editar">✎</button>
+                <button type="button" onclick="deleteSavingItem('${it.id}')" class="text-xs text-zinc-400 hover:text-rose-500 px-1" title="Eliminar">✕</button>
+              </div>
+            </div>
+
+            ${goalHtml}
+
+            <div class="pt-2 border-t border-[#eceef2] dark:border-[#2a2e37] flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div class="flex items-center gap-1.5 flex-1 min-w-[160px]">
+                <input id="sav-delta-input-${it.id}" type="number" step="any" min="0" placeholder="Monto ${isUsd ? 'USD' : 'ARS'}"
+                  class="w-full px-2.5 py-1.5 rounded-xl bg-[#f4f5f7] dark:bg-[#252830] mono-num font-bold text-xs text-[#181a1f] dark:text-white focus:outline-none" />
+                <button type="button" onclick="adjustSavingAmount('${it.id}', 1)"
+                  class="px-2.5 py-1.5 rounded-xl bg-[#e8f3ec] dark:bg-[#192620] text-[#1f7a4c] dark:text-[#4ade80] font-bold text-[11px] shrink-0 hover:opacity-85">
+                  + Sumar
+                </button>
+                <button type="button" onclick="adjustSavingAmount('${it.id}', -1)"
+                  class="px-2.5 py-1.5 rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400 font-bold text-[11px] shrink-0 hover:opacity-85">
+                  - Retirar
+                </button>
+              </div>
+              <label class="flex items-center gap-1.5 text-[10px] text-zinc-500 dark:text-zinc-400 cursor-pointer w-full">
+                <input id="sav-deduct-month-${it.id}" type="checkbox" class="accent-[#ee8434] rounded" />
+                <span>Al sumar, descontar este aporte de mi disponible de ${MONTH_NAMES[currentMonth - 1]}</span>
+              </label>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
     function getTodayDdMmYyyy() {
       const d = new Date();
       return `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}/${d.getFullYear()}`;
@@ -3733,7 +4063,7 @@
 
     function switchTab(tabName) {
       activeTab = tabName;
-      const tabs = ['resumen', 'tarjetas', 'fijos', 'perfil'];
+      const tabs = ['resumen', 'tarjetas', 'fijos', 'ahorros', 'perfil'];
       tabs.forEach((t) => {
         const sec = document.getElementById(`tab-${t}`);
         const nav = document.getElementById(`nav-${t}`);
@@ -6284,6 +6614,7 @@
           cotizacion_usd_default: 1540
         },
         categories: store.categories || JSON.parse(JSON.stringify(DEFAULT_CATEGORIES)),
+        savings: [],
         closedCycles: [],
         months: monthsObj,
         recurring: [],
@@ -6336,7 +6667,7 @@
 
     const SQL_MIGRATION_TEXT = "-- ============================================================================\n-- MIGRACI\u00d3N COMPLETA SUPABASE \u2014 MANGOAR (MIS GASTOS PERSONALES MENSUALES)\n-- Motor: PostgreSQL + Row Level Security (RLS) estricto por user_id\n-- ============================================================================\n\ncreate extension if not exists \"pgcrypto\";\n\n-- 0. TABLA DE GUARDADO DIRECTO POR EMAIL (USO PERSONAL SIN MAGIC LINK NI LOGIN)\ncreate table if not exists public.user_states (\n  email text primary key,\n  sueldo_base numeric(14,2) not null default 2700000.00,\n  app_state_json jsonb not null,\n  updated_at timestamptz not null default now()\n);\n\nalter table public.user_states enable row level security;\ndrop policy if exists \"user_states_all_by_email\" on public.user_states;\ncreate policy \"user_states_all_by_email\" on public.user_states\n  for all using (true) with check (true);\n\n-- 1. PERFILES / CONFIGURACI\u00d3N DEL USUARIO (profiles)\ncreate table if not exists public.profiles (\n  user_id uuid primary key references auth.users(id) on delete cascade,\n  email text,\n  sueldo_base numeric(14,2) not null default 2700000.00,\n  divisor_horas integer not null default 200,\n  recargo_hs_extra numeric(5,2) not null default 1.50,\n  cotizacion_usd_default numeric(12,2) not null default 1540.00,\n  tema_oscuro boolean not null default false,\n  app_state_json jsonb,\n  created_at timestamptz not null default now(),\n  updated_at timestamptz not null default now()\n);\n\n-- 2. MESES (months) \u2014 Ingresos y fechas de cierre/vencimiento de tarjetas por mes\ncreate table if not exists public.months (\n  id uuid primary key default gen_random_uuid(),\n  user_id uuid not null references auth.users(id) on delete cascade,\n  anio integer not null check (anio >= 2020 and anio <= 2100),\n  mes integer not null check (mes >= 1 and mes <= 12),\n  balance_inicial numeric(14,2) not null default 0.00,\n  sueldo_mes numeric(14,2) not null default 2700000.00,\n  horas_extras_real numeric(6,2) not null default 0.00,\n  reintegro_real numeric(14,2) not null default 0.00,\n  ingreso_extra_real numeric(14,2) not null default 0.00,\n  cotizacion_usd numeric(12,2) not null default 1540.00,\n  cierre_visa date,\n  vencimiento_visa date,\n  cierre_master date,\n  vencimiento_master date,\n  notas text,\n  created_at timestamptz not null default now(),\n  updated_at timestamptz not null default now(),\n  unique (user_id, anio, mes)\n);\n\n-- 3. MEDIOS DE PAGO (payment_methods)\ncreate table if not exists public.payment_methods (\n  id uuid primary key default gen_random_uuid(),\n  user_id uuid not null references auth.users(id) on delete cascade,\n  codigo text not null,\n  nombre text not null,\n  es_tarjeta boolean not null default true,\n  color text not null default '#ee8434',\n  orden integer not null default 1,\n  activo boolean not null default true,\n  created_at timestamptz not null default now()\n);\n\n-- 4. CATEGOR\u00cdAS (categories)\ncreate table if not exists public.categories (\n  id uuid primary key default gen_random_uuid(),\n  user_id uuid not null references auth.users(id) on delete cascade,\n  nombre text not null,\n  color text not null default '#ee8434',\n  icono text not null default '\ud83d\udce6',\n  presupuesto_mensual numeric(14,2),\n  created_at timestamptz not null default now()\n);\n\n-- 5. PLANTILLAS DE GASTOS FIJOS RECURRENTES (recurring)\ncreate table if not exists public.recurring (\n  id uuid primary key default gen_random_uuid(),\n  user_id uuid not null references auth.users(id) on delete cascade,\n  descripcion text not null,\n  monto_ars numeric(14,2) not null default 0.00,\n  monto_usd numeric(12,2),\n  payment_method_id uuid references public.payment_methods(id) on delete set null,\n  category_id uuid references public.categories(id) on delete set null,\n  ubicacion text not null default 'fijos' check (ubicacion in ('fijos', 'tarjeta_visa', 'tarjeta_master')),\n  desde_anio integer not null default 2026,\n  desde_mes integer not null default 1,\n  hasta_anio integer,\n  hasta_mes integer,\n  activo boolean not null default true,\n  client_sync_id text unique,\n  created_at timestamptz not null default now()\n);\n\n-- 6. DEUDAS EXTERNAS Y PR\u00c9STAMOS (debts)\ncreate table if not exists public.debts (\n  id uuid primary key default gen_random_uuid(),\n  user_id uuid not null references auth.users(id) on delete cascade,\n  nombre text not null,\n  saldo_total numeric(14,2) not null default 0.00,\n  cuota_mensual numeric(14,2) not null default 0.00,\n  tipo text not null check (tipo in ('externa', 'prestamo')),\n  activo boolean not null default true,\n  client_sync_id text unique,\n  created_at timestamptz not null default now()\n);\n\n-- 7. MOVIMIENTOS Y CONSUMOS (transactions)\ncreate table if not exists public.transactions (\n  id uuid primary key default gen_random_uuid(),\n  user_id uuid not null references auth.users(id) on delete cascade,\n  month_id uuid references public.months(id) on delete cascade,\n  anio integer not null,\n  mes integer not null,\n  fecha date not null default current_date,\n  descripcion text not null,\n  monto_ars numeric(14,2) not null default 0.00,\n  monto_usd numeric(12,2),\n  cotizacion numeric(12,2),\n  payment_method_id uuid references public.payment_methods(id) on delete set null,\n  medio_codigo text not null default 'visa',\n  category_id uuid references public.categories(id) on delete set null,\n  categoria_nombre text not null default 'General',\n  tipo text not null default 'consumo' check (tipo in ('consumo', 'fijo', 'deuda')),\n  cuota_actual integer,\n  cuota_total integer,\n  grupo_cuota_id uuid,\n  recurrente_id uuid references public.recurring(id) on delete set null,\n  client_sync_id text unique,\n  created_at timestamptz not null default now(),\n  updated_at timestamptz not null default now()\n);\n\ncreate index if not exists idx_months_user_ym on public.months(user_id, anio, mes);\ncreate index if not exists idx_tx_user_ym on public.transactions(user_id, anio, mes);\ncreate index if not exists idx_tx_grupo_cuota on public.transactions(grupo_cuota_id);\ncreate index if not exists idx_recurring_user on public.recurring(user_id, activo);\ncreate index if not exists idx_debts_user on public.debts(user_id, activo);\n\nalter table public.profiles enable row level security;\nalter table public.months enable row level security;\nalter table public.payment_methods enable row level security;\nalter table public.categories enable row level security;\nalter table public.recurring enable row level security;\nalter table public.debts enable row level security;\nalter table public.transactions enable row level security;\n\ncreate policy \"profiles_select_own\" on public.profiles for select using (auth.uid() = user_id);\ncreate policy \"profiles_insert_own\" on public.profiles for insert with check (auth.uid() = user_id);\ncreate policy \"profiles_update_own\" on public.profiles for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"profiles_delete_own\" on public.profiles for delete using (auth.uid() = user_id);\n\ncreate policy \"months_select_own\" on public.months for select using (auth.uid() = user_id);\ncreate policy \"months_insert_own\" on public.months for insert with check (auth.uid() = user_id);\ncreate policy \"months_update_own\" on public.months for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"months_delete_own\" on public.months for delete using (auth.uid() = user_id);\n\ncreate policy \"payment_methods_select_own\" on public.payment_methods for select using (auth.uid() = user_id);\ncreate policy \"payment_methods_insert_own\" on public.payment_methods for insert with check (auth.uid() = user_id);\ncreate policy \"payment_methods_update_own\" on public.payment_methods for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"payment_methods_delete_own\" on public.payment_methods for delete using (auth.uid() = user_id);\n\ncreate policy \"categories_select_own\" on public.categories for select using (auth.uid() = user_id);\ncreate policy \"categories_insert_own\" on public.categories for insert with check (auth.uid() = user_id);\ncreate policy \"categories_update_own\" on public.categories for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"categories_delete_own\" on public.categories for delete using (auth.uid() = user_id);\n\ncreate policy \"recurring_select_own\" on public.recurring for select using (auth.uid() = user_id);\ncreate policy \"recurring_insert_own\" on public.recurring for insert with check (auth.uid() = user_id);\ncreate policy \"recurring_update_own\" on public.recurring for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"recurring_delete_own\" on public.recurring for delete using (auth.uid() = user_id);\n\ncreate policy \"debts_select_own\" on public.debts for select using (auth.uid() = user_id);\ncreate policy \"debts_insert_own\" on public.debts for insert with check (auth.uid() = user_id);\ncreate policy \"debts_update_own\" on public.debts for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"debts_delete_own\" on public.debts for delete using (auth.uid() = user_id);\n\ncreate policy \"transactions_select_own\" on public.transactions for select using (auth.uid() = user_id);\ncreate policy \"transactions_insert_own\" on public.transactions for insert with check (auth.uid() = user_id);\ncreate policy \"transactions_update_own\" on public.transactions for update using (auth.uid() = user_id) with check (auth.uid() = user_id);\ncreate policy \"transactions_delete_own\" on public.transactions for delete using (auth.uid() = user_id);\n";
     const MANIFEST_JSON_TEXT = "{\n  \"id\": \"./\",\n  \"name\": \"MangoAR \u2014 Mis Gastos Mensuales\",\n  \"short_name\": \"MangoAR\",\n  \"description\": \"Control de gastos personales mensuales en ARS y USD con ciclos de tarjeta, cuotas y gastos fijos.\",\n  \"start_url\": \"./\",\n  \"scope\": \"./\",\n  \"display\": \"standalone\",\n  \"orientation\": \"portrait\",\n  \"background_color\": \"#141619\",\n  \"theme_color\": \"#141619\",\n  \"lang\": \"es-AR\",\n  \"icons\": [\n    {\n      \"src\": \"icon-192.png\",\n      \"sizes\": \"192x192\",\n      \"type\": \"image/png\",\n      \"purpose\": \"any\"\n    },\n    {\n      \"src\": \"icon-192.png\",\n      \"sizes\": \"192x192\",\n      \"type\": \"image/png\",\n      \"purpose\": \"maskable\"\n    },\n    {\n      \"src\": \"icon-512.png\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/png\",\n      \"purpose\": \"any\"\n    },\n    {\n      \"src\": \"icon-512.png\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/png\",\n      \"purpose\": \"maskable\"\n    },\n    {\n      \"src\": \"icon-192.svg\",\n      \"sizes\": \"192x192\",\n      \"type\": \"image/svg+xml\",\n      \"purpose\": \"any\"\n    },\n    {\n      \"src\": \"icon-512.svg\",\n      \"sizes\": \"512x512\",\n      \"type\": \"image/svg+xml\",\n      \"purpose\": \"any\"\n    }\n  ]\n}\n";
-    const SW_JS_TEXT = "const CACHE_NAME = 'mangoar-pwa-v14';\nconst ASSETS = [\n  './',\n  './index.html',\n  './manifest.json',\n  './icon-192.png',\n  './icon-512.png',\n  './icon-192.svg',\n  './icon-512.svg'\n];\n\nself.addEventListener('install', (event) => {\n  event.waitUntil(\n    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting())\n  );\n});\n\nself.addEventListener('activate', (event) => {\n  event.waitUntil(\n    caches.keys().then((keys) =>\n      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))\n    ).then(() => self.clients.claim())\n  );\n});\n\nself.addEventListener('fetch', (event) => {\n  if (event.request.method !== 'GET') return;\n  // Nunca interceptar ni cachear llamadas a GitHub API o Supabase\n  if (!event.request.url.startsWith(self.location.origin)) return;\n  event.respondWith(\n    fetch(event.request)\n      .then((networkRes) => {\n        if (networkRes && networkRes.status === 200) {\n          const copy = networkRes.clone();\n          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));\n        }\n        return networkRes;\n      })\n      .catch(() => caches.match(event.request))\n  );\n});\n";
+    const SW_JS_TEXT = "const CACHE_NAME = 'mangoar-pwa-v15';\nconst ASSETS = [\n  './',\n  './index.html',\n  './manifest.json',\n  './icon-192.png',\n  './icon-512.png',\n  './icon-192.svg',\n  './icon-512.svg'\n];\n\nself.addEventListener('install', (event) => {\n  event.waitUntil(\n    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting())\n  );\n});\n\nself.addEventListener('activate', (event) => {\n  event.waitUntil(\n    caches.keys().then((keys) =>\n      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))\n    ).then(() => self.clients.claim())\n  );\n});\n\nself.addEventListener('fetch', (event) => {\n  if (event.request.method !== 'GET') return;\n  // Nunca interceptar ni cachear llamadas a GitHub API o Supabase\n  if (!event.request.url.startsWith(self.location.origin)) return;\n  event.respondWith(\n    fetch(event.request)\n      .then((networkRes) => {\n        if (networkRes && networkRes.status === 200) {\n          const copy = networkRes.clone();\n          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));\n        }\n        return networkRes;\n      })\n      .catch(() => caches.match(event.request))\n  );\n});\n";
     const VERCEL_JSON_TEXT = "{\n  \"version\": 2,\n  \"cleanUrls\": true,\n  \"headers\": [\n    {\n      \"source\": \"/sw.js\",\n      \"headers\": [\n        { \"key\": \"Cache-Control\", \"value\": \"public, max-age=0, must-revalidate\" },\n        { \"key\": \"Service-Worker-Allowed\", \"value\": \"/\" }\n      ]\n    },\n    {\n      \"source\": \"/manifest.json\",\n      \"headers\": [\n        { \"key\": \"Content-Type\", \"value\": \"application/manifest+json\" }\n      ]\n    }\n  ]\n}\n";
     const ICON_SVG_TEXT = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\" width=\"512\" height=\"512\">\n  <rect width=\"512\" height=\"512\" rx=\"112\" fill=\"#141619\"/>\n  <rect x=\"72\" y=\"136\" width=\"368\" height=\"240\" rx=\"48\" fill=\"none\" stroke=\"#EE8434\" stroke-width=\"36\"/>\n  <path d=\"M160 288l64-64 56 48 72-80\" fill=\"none\" stroke=\"#EE8434\" stroke-width=\"36\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n</svg>\n";
     const ICON_192_PNG_B64 = "iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAEP0lEQVR42u3dTUokQRRF4czAJYggzl2ei3F5zkUQ96Cjhqah1ar8iXhxvzPsgVVknhMvorNK12Uwbu/uPxdMy8f72zrS+1nJjuQoVtIjOYaV+EgOYSU+kkNYiY/kEFbiIzmERn5UYm/HVuIjeRo08iN5GjTyIzmCRn4kR9DIj+QIGvmRHEEjP5IjaORHcgSN/EiOoJEfyRE0lwnJNKs/kqdAIz+SI7AFgi2Q1R+pU8AEgAlg9UfqFDABYAJY/ZE6BUwAmABWf6ROARMAJgAQHYDtD1K3QSYATABAAIAAgCxWB2CYAIAAAAEAAgAEAAgAEAAgAEAAgAAAAQACAAQACACoyU2lN/vy9OCOFeHx+bXE+yzxfQDiCyEyAOILITIA4gsh9hBM/rkZ7f42FwfJ97m5KEi+383FQPJ99yAM0TSrAJLvvwkAE8Dqj1QPTABE0+1J8Jbqq3zQymo+/n0tNwHI7/7EBkB+98kZANMcQAWAIeRPjkAAVv7oCARA/ugIBED+6AgEQP7oCARA/ugIBED+6AgEQP7oCG4ocoxoIzwN3UPe2Z++C+Agyf7+9x4Skd8WaJptCPkFUF7ssyIgvwCGFe3l6eHQEMgvgBKr7Kj/s5L4cXMBdJJ37wi2/rzU71oIoLC05BdAWfn3OheQXwBl5d/jUE1+AZSX/5rXIr8AppL/ktckvwCmlP835wLyC2Bq+b97H+QXQIz8/74fv0dVACXkP2KV9REHAZSSfzTZyC+A01fYUaQjvwC6bS8en1+7Ckh+AQyxt+4hIvkFMNTB8kwhyS+AoeQ/U0zyC2BI+c84F5BfAEPLf6Ss5BdAGflHj0kA5D9Nsq0/l/wCKCv/1nMB+QVQXv5rX4v8Aphye/Hd54n+TAry78f0vxv08fn1qkkwwkcYiG4CdJkExBNAbATkF0BsBOQXQGwE5BdAbATkF0BsBOQXwJIeAQQACAAQACAAQACAAAABAAIABAAIABAAIABAAIAAAAEcjD8U5z7FTwARuD97st7e3X+6WOhNry8nOQPAGSCtelj9TQBghABMAat/dABAfACmgNU/fgKIgPzxWyARkD/+DCAC8p9J1yfBP+FJMfGjAxAC8QUgBOILAAg5BAMCAAQACAAQACAAQACAAAABAAIABAAIABAAcHEAH+9vq8uARD7e31YTALZAgAAAAQCBATgII/EAbALABHAJIADbIARuf0wAmAD/KwOYffU3AWAC/FQIMOvqbwLABPhtKcBsq78JABPg0mKAWVb/HyeACDCz/LZAsAXaWhBQdfX/9QQQAWaU/6ItkAgwm/wXnwFEgJnkv+oQLALMIv9VAYgAs8h/dQAiwAzybwpABKgu/+YARIDK8i/Lsuwqr786jyri7zYBTANUlX/3CWAaoIr4hwcgBFTYVZy2ZRECRtxOn75nFwJGOkd2PbSKAT2kHyYAUZC9N1+K/RMSFYBKMAAAAABJRU5ErkJggg==";
